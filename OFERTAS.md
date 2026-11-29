@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-11-28 · 75 ofertas de los últimos 21 días.
+Actualizado: 2026-11-29 · 78 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -32,6 +32,7 @@ Actualizado: 2026-11-28 · 75 ofertas de los últimos 21 días.
 | ★★★★ | [3D Environment Artist — Flexible Hours & Remote Day](https://www.adzuna.es/details/5979506615?utm_medium=api&utm_source=40fef500) | Digital Sun (en tu lista) | Valencia, Comunidad Valenciana | 2026-11-26 | 2026-11-26 | Adzuna |
 | ★★★★ | [3D Artist/unreal Designer](https://www.adzuna.it/details/5978674807?utm_medium=api&utm_source=40fef500) | Balich Worldwide Shows | Milano, Provincia di Milano | 2026-11-25 | 2026-11-26 | Adzuna |
 | ★★★★ | [CDD 3D Environment Artist Projet Non Annoncé H/F](https://www.adzuna.fr/details/5980256385?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Bordeaux, Gironde | 2026-11-27 | 2026-11-27 | Adzuna |
+| ★★★★ | [Artista de Entornos (Environment Artist)](https://www.adzuna.es/details/5981700984?utm_medium=api&utm_source=40fef500) | Pitch Black Creative | Madrid, Comunidad de Madrid | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [Level Artist](https://pl.indeed.com/viewjob?jk=895adf6a4c07ed8c) | TECHLAND (en tu lista) | Wrocław, DO, Poland | 2026-11-12 | 2026-11-24 | Indeed |
 | ★★★ | [Game Artist - Paper.io 2](https://www.linkedin.com/jobs/view/4446350993) | Voodoo | Barcelona, Catalonia, Spain | 2026-11-14 | 2026-11-24 | Linkedin |
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
@@ -78,4 +79,6 @@ Actualizado: 2026-11-28 · 75 ofertas de los últimos 21 días.
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4489666703) | Game Companies | Stockholm, Stockholm County, Sweden | 2026-11-09 | 2026-11-27 | Linkedin |
 | ★★★ | [CDD 3D Artist Confirmé H/F](https://www.adzuna.fr/details/5980256416?utm_medium=api&utm_source=40fef500) | Ludogram | Lille, Nord | 2026-11-27 | 2026-11-27 | Adzuna |
 | ★★★ | [Game Artist](https://www.linkedin.com/jobs/view/4467070166) | ELK Studios | Stockholm, Stockholm County, Sweden | 2026-11-10 | 2026-11-28 | Linkedin |
+| ★★★ | [3D Artist](https://www.adzuna.it/details/5981985215?utm_medium=api&utm_source=40fef500) | DAY 4 NIGHT PRODUCTIONS SRL | Milano, Provincia di Milano | 2026-11-28 | 2026-11-29 | Adzuna |
+| ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★ | [3D Artist (Stories LifeTM)](https://www.adzuna.es/details/5962966405?utm_medium=api&utm_source=40fef500) | SUBARA SG Ltd. | España | 2026-11-12 | 2026-11-24 | Adzuna |
