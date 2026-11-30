@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-11-29 · 78 ofertas de los últimos 21 días.
+Actualizado: 2026-11-30 · 78 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
