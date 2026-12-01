@@ -38,6 +38,19 @@ portales:
   gamejobs_co: true
   gamesindustry: true
   grackle: true
+  workwithindies: true
+
+# Estudios cuyas webs de empleo se leen directamente cada día.
+# plataforma: workable, smartrecruiters, greenhouse, lever, ashby o personio.
+# id: el identificador del estudio en esa plataforma (sale en la dirección de su página de empleo).
+estudios_vigilados:
+  # Simulación y serious games (vehículos, aviones y entornos realistas)
+  - {nombre: "Bohemia Interactive Simulations", plataforma: workable, id: "bohemia-interactive-simulations-inc"}
+  # Estudios de videojuegos
+  - {nombre: "CD Projekt Red", plataforma: smartrecruiters, id: "CDPROJEKTRED"}
+  - {nombre: "People Can Fly", plataforma: smartrecruiters, id: "PeopleCanFly"}
+  - {nombre: "Sperasoft", plataforma: workable, id: "sperasoft"}
+  - {nombre: "Side", plataforma: workable, id: "sideinc"}
 
 # Jooble: ubicaciones de texto libre
 jooble:
@@ -58,6 +71,10 @@ filtros:
     - "3d generalist"
     - "3d modeler"
     - "3d modeller"
+    - "environment modeler"
+    - "environment modeller"
+    - "prop modeler"
+    - "3d modeling"
     - "game artist"
     - "level artist"
     - "asset artist"
