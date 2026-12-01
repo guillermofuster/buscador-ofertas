@@ -1,4 +1,4 @@
-"""Buscador de ofertas de arte 3D para videojuegos (JobSpy + Adzuna + Jooble + portales de videojuegos).
+"""Buscador de ofertas de arte 3D para videojuegos (JobSpy + Adzuna + Jooble + portales de videojuegos + webs de estudios).
 
 Uso: python buscador.py
 Claves (variables de entorno, opcionales):
@@ -187,7 +187,7 @@ def _txt(h: str) -> str:
 
 
 def _rss_fecha(s: str) -> str | None:
-    for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%d %b %Y %H:%M:%S %z"):
+    for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z"):
         try:
             return datetime.strptime(s.strip(), fmt).date().isoformat()
         except Exception:
@@ -227,6 +227,24 @@ def buscar_portales(cfg) -> list[dict]:
                                   descripcion=_txt((re.search(r"<description>(.*?)</description>", it, re.S) or [None, ""])[1])))
         except Exception as e:
             log(f"RemoteGameJobs error: {e}")
+
+    if activos.get("workwithindies", True):  # RSS de Work With Indies (indies, mucho remoto y freelance)
+        try:
+            x = _get("https://www.workwithindies.com/careers/rss.xml")
+            for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+                t = _txt((re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1])
+                m = re.match(r"(.+?) is hiring an? (.+?) to work from (.+)$", t)
+                link = (re.search(r"<link>(.*?)</link>", it, re.S) or [None, ""])[1].strip()
+                if not (m and link):
+                    continue
+                lugar = m.group(3).strip()
+                rem = lugar.lower() in ("anywhere", "remote", "worldwide")
+                out.append(oferta(empresa=m.group(1), puesto=m.group(2), url=link, fuente="Work With Indies",
+                                  pais="Remoto" if rem else lugar, ubicacion=lugar, remoto=rem,
+                                  publicada=_rss_fecha((re.search(r"<pubDate>(.*?)</pubDate>", it) or [None, ""])[1]),
+                                  descripcion=_txt((re.search(r"<description>(.*?)</description>", it, re.S) or [None, ""])[1])))
+        except Exception as e:
+            log(f"Work With Indies error: {e}")
 
     if activos.get("stratos", True):  # RSS de ofertas de Stratos (España)
         try:
@@ -314,6 +332,71 @@ def buscar_portales(cfg) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- webs de empleo de estudios concretos
+def buscar_estudios(cfg) -> list[dict]:
+    """Lee directamente las ofertas de los estudios de 'estudios_vigilados' (APIs públicas de sus plataformas de empleo)."""
+    out = []
+    for e in cfg.get("estudios_vigilados") or []:
+        nombre, ats, slug = e.get("nombre"), (e.get("plataforma") or "").lower(), e.get("id")
+        try:
+            if ats == "workable":
+                d = requests.get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}", headers=UA_WEB, timeout=30).json()
+                for j in d.get("jobs") or []:
+                    lugar = ", ".join(x for x in (j.get("city"), j.get("country")) if x)
+                    out.append(oferta(empresa=nombre, puesto=j.get("title"), url=j.get("url") or j.get("shortlink"),
+                                      fuente=f"Web de {nombre}", pais=j.get("country") or "", ubicacion=lugar,
+                                      remoto=bool(j.get("telecommuting")), publicada=fecha_iso(j.get("published_on"))))
+            elif ats == "smartrecruiters":
+                d = requests.get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100", headers=UA, timeout=30).json()
+                for j in d.get("content") or []:
+                    loc = j.get("location") or {}
+                    out.append(oferta(empresa=nombre, puesto=j.get("name"),
+                                      url=f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}",
+                                      fuente=f"Web de {nombre}", pais=(loc.get("country") or "").upper(),
+                                      ubicacion=loc.get("fullLocation") or loc.get("city") or "",
+                                      remoto=bool(loc.get("remote")), publicada=fecha_iso(j.get("releasedDate"))))
+            elif ats == "greenhouse":
+                d = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", headers=UA, timeout=30).json()
+                for j in d.get("jobs") or []:
+                    lugar = (j.get("location") or {}).get("name") or ""
+                    out.append(oferta(empresa=nombre, puesto=j.get("title"), url=j.get("absolute_url"),
+                                      fuente=f"Web de {nombre}", pais=lugar, ubicacion=lugar,
+                                      remoto="remote" in lugar.lower(), publicada=fecha_iso(j.get("updated_at"))))
+            elif ats == "lever":
+                d = requests.get(f"https://api.lever.co/v0/postings/{slug}?mode=json", headers=UA, timeout=30).json()
+                for j in d or []:
+                    lugar = (j.get("categories") or {}).get("location") or ""
+                    out.append(oferta(empresa=nombre, puesto=j.get("text"), url=j.get("hostedUrl"),
+                                      fuente=f"Web de {nombre}", pais=lugar, ubicacion=lugar,
+                                      remoto=(j.get("workplaceType") == "remote"), publicada=fecha_iso(j.get("createdAt")),
+                                      descripcion=j.get("descriptionPlain") or ""))
+            elif ats == "ashby":
+                d = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}", headers=UA, timeout=30).json()
+                for j in d.get("jobs") or []:
+                    lugar = j.get("location") or ""
+                    out.append(oferta(empresa=nombre, puesto=j.get("title"), url=j.get("jobUrl"),
+                                      fuente=f"Web de {nombre}", pais=lugar, ubicacion=lugar,
+                                      remoto=bool(j.get("isRemote")), publicada=fecha_iso(j.get("publishedAt")),
+                                      descripcion=j.get("descriptionPlain") or ""))
+            elif ats == "personio":
+                x = _get(f"https://{slug}.jobs.personio.de/xml")
+                for it in re.findall(r"<position>(.*?)</position>", x, re.S):
+                    def g(t, it=it):
+                        return _txt((re.search(rf"<{t}>(.*?)</{t}>", it, re.S) or [None, ""])[1])
+                    out.append(oferta(empresa=nombre, puesto=g("name"),
+                                      url=f"https://{slug}.jobs.personio.de/job/{g('id')}",
+                                      fuente=f"Web de {nombre}", pais=g("office"), ubicacion=g("office"),
+                                      publicada=fecha_iso(g("createdAt")), descripcion=g("value")))
+            else:
+                log(f"Plataforma desconocida para {nombre}: {ats}")
+                continue
+            time.sleep(1)
+        except Exception as ex:
+            log(f"{nombre} ({ats}) error: {ex}")
+    log(f"Estudios vigilados: {len(out)} ofertas")
+    return out
+
+
 # ---------------------------------------------------------------- filtros
 def contiene(texto: str, palabras) -> str | None:
     t = f" {texto.lower()} "
@@ -334,7 +417,7 @@ def evaluar(o: dict, cfg) -> tuple[bool, str]:
     titulo = (o["puesto"] or "")
     if not contiene(titulo, f["titulo_incluye"]):
         return False, "título no es de arte 3D"
-    if (p := contiene(titulo, f["titulo_excluye"])):
+    if (p := contiene(titulo, f["titulo_excluye"])) and not (p.strip() == "concept" and "3d" in titulo.lower()):
         return False, f"título excluido ({p.strip()})"
     texto = f"{o['empresa'] or ''} {o['descripcion']}"
     if (p := contiene(texto, f["sector_excluye"])):
@@ -382,7 +465,7 @@ def main():
     vistas_clave = {f"{norm_empresa(v['empresa'])}|{(v['puesto'] or '').lower().strip()}" for v in historico.values()}
     en_lista = {norm_empresa(e) for e in cfg.get("empresas_en_lista") or []}
 
-    brutas = buscar_jobspy(cfg) + buscar_adzuna(cfg) + buscar_jooble(cfg) + buscar_portales(cfg)
+    brutas = buscar_jobspy(cfg) + buscar_adzuna(cfg) + buscar_jooble(cfg) + buscar_portales(cfg) + buscar_estudios(cfg)
     log(f"Total bruto: {len(brutas)}")
 
     nuevas, descartes = [], {}
