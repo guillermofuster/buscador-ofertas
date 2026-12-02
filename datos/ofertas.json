@@ -1498,5 +1498,39 @@
   "encaje": 3,
   "encontrada": "2026-12-01",
   "anios": null
+ },
+ "a4b1867cd436dcfa24a2": {
+  "empresa": "Milestone",
+  "puesto": "Junior Environment Artist",
+  "url": "https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500",
+  "fuente": "Adzuna",
+  "pais": "IT",
+  "ubicacion": "Milano, Provincia di Milano",
+  "remoto": false,
+  "publicada": "2026-12-01",
+  "descripcion": "Milestone è un’azienda fondata nel 1996 che sviluppa e pubblica worldwide videogiochi multipiattaforma. Nella sua line-up sono presenti sia titoli basati su licenze prestigiose come MotoGP e Supercross che IP proprietarie. Grazie al nostro knowhow tecnologico e creativo abbiamo saputo imporci sul mercato a livello internazionale nel segmento dei videogiochi racing, per cui siamo riconosciuti ed apprezzati in tutto il mondo. La nostra è la storia di una realtà solida, dinamica, in continua cresc…",
+  "salario": null,
+  "en_lista": true,
+  "id": "a4b1867cd436dcfa24a2",
+  "encaje": 5,
+  "encontrada": "2026-12-02",
+  "anios": null
+ },
+ "3cec16319bc8c206a058": {
+  "empresa": "Eurosystem S.p.A.",
+  "puesto": "3D Generalist",
+  "url": "https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500",
+  "fuente": "Adzuna",
+  "pais": "IT",
+  "ubicacion": "Bologna, Provincia di Bologna",
+  "remoto": false,
+  "publicada": "2026-12-01",
+  "descripcion": "Eurosystem S.p.A. è una nota società nel campo dell’Information and Communication Technology. La sua storia inizia nel 1979 a Treviso e continua all’interno di un percorso evolutivo costantemente in crescita. Si presenta sul mercato del Nord e Centro Italia con 6 sedi (Treviso, Bergamo, Bologna, Udine, Ferrara, Firenze), 150 professionisti interni e oltre 1300 clienti. Ad oggi è diventata un Gruppo di più realtà specializzate che mira a garantire soluzione informatiche di qualità per la trasfor…",
+  "salario": null,
+  "en_lista": false,
+  "id": "3cec16319bc8c206a058",
+  "encaje": 3,
+  "encontrada": "2026-12-02",
+  "anios": null
  }
 }

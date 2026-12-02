@@ -1,16 +1,14 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-01 · 81 ofertas de los últimos 21 días.
+Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
 | ★★★★★ | [3D Environment Artist & Level Designer](https://www.linkedin.com/jobs/view/4492007178) | ScapeTheGame | Stockholm, Stockholm County, Sweden | 2026-11-18 | 2026-11-24 | Linkedin |
-| ★★★★★ | [Environment Artist](https://www.linkedin.com/jobs/view/4487452808) | Coffee Stain North | Stockholm, Stockholm County, Sweden | 2026-11-10 | 2026-11-24 | Linkedin |
 | ★★★★★ | [Environment Artist](https://www.adzuna.es/details/5972391311?utm_medium=api&utm_source=40fef500) | Bespoke Pixel | Barcelona | 2026-11-20 | 2026-11-24 | Adzuna |
 | ★★★★★ | [Expression of Interest - Unreal Environment Artist](https://jooble.org/away/9006308551365417458?p=1&pos=1&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=10&scr=419.5437&bscr=419.5437&aq=6268472249446129900&elckey=-7639652411686398128) | AGBO | Los Angeles, CA (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★★ | [3D Environment Artist](https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job) | Sperasoft (en tu lista) | Remoto (remoto) | 2026-11-25 | 2026-11-25 | RemoteGameJobs |
-| ★★★★ | [Unreal Environment Artist (m/f/d)](https://www.linkedin.com/jobs/view/4489613676) | welevel | Munich, Bavaria, Germany | 2026-11-10 | 2026-11-24 | Linkedin |
-| ★★★★ | [3D artist](https://se.indeed.com/viewjob?jk=413dd28dd4b7a144) | Seventy Agency | Stockholm, AB, Sweden | 2026-11-10 | 2026-11-24 | Indeed |
+| ★★★★★ | [Junior Environment Artist](https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500) | Milestone (en tu lista) | Milano, Provincia di Milano | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★★ | [3D Artist @ Rits Center](https://www.adzuna.pl/details/5960992312?utm_medium=api&utm_source=40fef500) | Rits Center | Polska | 2026-11-11 | 2026-11-24 | Adzuna |
 | ★★★★ | [Remote 3D Vehicle Artist for Mobile Racing](https://www.adzuna.es/details/5973970914?utm_medium=api&utm_source=40fef500) | Jobgether | España | 2026-11-21 | 2026-11-24 | Adzuna |
 | ★★★★ | [Environment Artist - Realistic Worlds for Unreal Engine](https://www.adzuna.es/details/5962953885?utm_medium=api&utm_source=40fef500) | Bespoke Pixel | Barcelona, Cataluña | 2026-11-12 | 2026-11-24 | Adzuna |
@@ -77,11 +75,11 @@ Actualizado: 2026-12-01 · 81 ofertas de los últimos 21 días.
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5978672572?utm_medium=api&utm_source=40fef500) | Cubobianco | Firenze, Provincia di Firenze | 2026-11-25 | 2026-11-26 | Adzuna |
 | ★★★ | [Stage - 6 mois - Level Artist (F/H/NB) [AAA Project] - Janvier 2027](https://gamejobs.co/Stage-6-mois-Level-Artist-F-H-NB-AAA-Project-Janvier-2027-at-Ubisoft) | Ubisoft (en tu lista) | Annecy, France | 2026-11-26 | 2026-11-26 | GameJobs.co |
 | ★★★ | [CDD 3D Artist Confirmé H/F](https://www.adzuna.fr/details/5980256416?utm_medium=api&utm_source=40fef500) | Ludogram | Lille, Nord | 2026-11-27 | 2026-11-27 | Adzuna |
-| ★★★ | [Game Artist](https://www.linkedin.com/jobs/view/4467070166) | ELK Studios | Stockholm, Stockholm County, Sweden | 2026-11-10 | 2026-11-28 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5981985215?utm_medium=api&utm_source=40fef500) | DAY 4 NIGHT PRODUCTIONS SRL | Milano, Provincia di Milano | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [3D Generalist Artist (Stylized / Mobile Games)](https://www.linkedin.com/jobs/view/4494589812) | Game Companies | Tallinn, Harjumaa, Estonia (remoto) | 2026-11-24 | 2026-12-01 | Linkedin |
 | ★★★ | [3D Game Artist - Core - Puzzle Unit](https://www.linkedin.com/jobs/view/4473785460) | Voodoo | Paris, Île-de-France, France (remoto) | 2026-11-12 | 2026-12-01 | Linkedin |
 | ★★★ | [Vehicle / Hard-Surface Concept & 3D Artist](https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist) | Mad Mabel | CET ± 4 hours | 2026-11-17 | 2026-12-01 | Work With Indies |
 | ★★★ | [3D Generalist](https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist) | lovingly sourced | PT ± 3 hours | 2026-11-14 | 2026-12-01 | Work With Indies |
+| ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★ | [3D Artist (Stories LifeTM)](https://www.adzuna.es/details/5962966405?utm_medium=api&utm_source=40fef500) | SUBARA SG Ltd. | España | 2026-11-12 | 2026-11-24 | Adzuna |
