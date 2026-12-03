@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
+Actualizado: 2026-12-03 · 82 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -9,10 +9,9 @@ Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
 | ★★★★★ | [Expression of Interest - Unreal Environment Artist](https://jooble.org/away/9006308551365417458?p=1&pos=1&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=10&scr=419.5437&bscr=419.5437&aq=6268472249446129900&elckey=-7639652411686398128) | AGBO | Los Angeles, CA (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★★ | [3D Environment Artist](https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job) | Sperasoft (en tu lista) | Remoto (remoto) | 2026-11-25 | 2026-11-25 | RemoteGameJobs |
 | ★★★★★ | [Junior Environment Artist](https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500) | Milestone (en tu lista) | Milano, Provincia di Milano | 2026-12-01 | 2026-12-02 | Adzuna |
-| ★★★★ | [3D Artist @ Rits Center](https://www.adzuna.pl/details/5960992312?utm_medium=api&utm_source=40fef500) | Rits Center | Polska | 2026-11-11 | 2026-11-24 | Adzuna |
+| ★★★★★ | [Junior 3D Artist](https://se.indeed.com/viewjob?jk=ab4eeeb0a985c1e0) | Neon Giant AB (en tu lista) | Uppsala, C, Sweden | 2026-11-26 | 2026-12-03 | Indeed |
 | ★★★★ | [Remote 3D Vehicle Artist for Mobile Racing](https://www.adzuna.es/details/5973970914?utm_medium=api&utm_source=40fef500) | Jobgether | España | 2026-11-21 | 2026-11-24 | Adzuna |
 | ★★★★ | [Environment Artist - Realistic Worlds for Unreal Engine](https://www.adzuna.es/details/5962953885?utm_medium=api&utm_source=40fef500) | Bespoke Pixel | Barcelona, Cataluña | 2026-11-12 | 2026-11-24 | Adzuna |
-| ★★★★ | [Environment Artist](https://www.adzuna.de/details/5962042485?utm_medium=api&utm_source=40fef500) | Techtive Games GmbH (en tu lista) | Wedding, Berlin | 2026-11-11 | 2026-11-24 | Adzuna |
 | ★★★★ | [STAGE DE FIN D'ÉTUDE H/F : ENVIRONMENT ARTIST 3D FERROVIAIRE](https://www.adzuna.fr/details/5976856021?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★★ | [3D Environment Artist H/F (Projet non annoncé)](https://www.adzuna.fr/details/5964192900?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Talence, Bordeaux | 2026-11-13 | 2026-11-24 | Adzuna |
 | ★★★★ | [3D Environment Artist H/F (Projet narratif non annoncé)](https://www.adzuna.fr/details/5963464634?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Bordeaux, Gironde | 2026-11-12 | 2026-11-24 | Adzuna |
@@ -32,11 +31,13 @@ Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
 | ★★★★ | [CDD 3D Environment Artist Projet Non Annoncé H/F](https://www.adzuna.fr/details/5980256385?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Bordeaux, Gironde | 2026-11-27 | 2026-11-27 | Adzuna |
 | ★★★★ | [Artista de Entornos (Environment Artist)](https://www.adzuna.es/details/5981700984?utm_medium=api&utm_source=40fef500) | Pitch Black Creative | Madrid, Comunidad de Madrid | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★★ | [3D Environment Modeler (Blender)](https://www.workwithindies.com/careers/seedbound-3d-environment-modeler-blender) | Seedbound | Anywhere (remoto) | 2026-11-24 | 2026-12-01 | Work With Indies |
+| ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.linkedin.com/jobs/view/4495445212) | Rheinmetall | Bremen, Bremen, Germany | 2026-12-02 | 2026-12-03 | Linkedin |
+| ★★★★ | [Unreal Engine – Environment Artist (m/w/d)](https://de.indeed.com/viewjob?jk=6b9819f6c4ad7cbf) | Rheinmetall | Bremen, HB, Germany | 2026-12-02 | 2026-12-03 | Indeed |
+| ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/details/5986779165?utm_medium=api&utm_source=40fef500) | Rheinmetall Electronics GmbH | Bremen, Deutschland | 2026-12-02 | 2026-12-03 | Adzuna |
 | ★★★ | [Level Artist](https://pl.indeed.com/viewjob?jk=895adf6a4c07ed8c) | TECHLAND (en tu lista) | Wrocław, DO, Poland | 2026-11-12 | 2026-11-24 | Indeed |
 | ★★★ | [Game Artist - Paper.io 2](https://www.linkedin.com/jobs/view/4446350993) | Voodoo | Barcelona, Catalonia, Spain | 2026-11-14 | 2026-11-24 | Linkedin |
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4492117451) | Jobgether | Germany | 2026-11-19 | 2026-11-24 | Linkedin |
-| ★★★ | [DWAnimations zoekt 3D artist Stagiair(e) eerste halfjaar 2027](https://www.linkedin.com/jobs/view/4489039119) | 3ddy | Leerdam, South Holland, Netherlands | 2026-11-11 | 2026-11-24 | Linkedin |
 | ★★★ | [Range Creator/ 3D Artist](https://se.indeed.com/viewjob?jk=9f7d036f132dc4bd) | incluso | Malmö, M, Sweden | 2026-11-23 | 2026-11-24 | Indeed |
 | ★★★ | [Generalist Game Artist](https://www.linkedin.com/jobs/view/4489745621) | Yore & Yonder | Stockholm, Stockholm County, Sweden | 2026-11-16 | 2026-11-24 | Linkedin |
 | ★★★ | [Remote 3D Artist: Stylized Assets for Unity](https://www.adzuna.es/details/5963029074?utm_medium=api&utm_source=40fef500) | SUBARA SG Ltd. | España | 2026-11-12 | 2026-11-24 | Adzuna |
@@ -44,7 +45,6 @@ Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
 | ★★★ | [Remote Stylized Environment Artist for Games](https://www.adzuna.es/details/5962973339?utm_medium=api&utm_source=40fef500) | Angry Mob Games (en tu lista) | Barcelona, Cataluña | 2026-11-12 | 2026-11-24 | Adzuna |
 | ★★★ | [Pflichtpraktikum - Videospiel 3D Artist (m/w/d)](https://www.adzuna.de/details/5968998518?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-11-17 | 2026-11-24 | Adzuna |
 | ★★★ | [3D Artist Confirmé H/F/NB](https://www.adzuna.fr/details/5967507992?utm_medium=api&utm_source=40fef500) | Ludogram | La-Madeleine, Lille | 2026-11-16 | 2026-11-24 | Adzuna |
-| ★★★ | [3D Artist H/F/NB](https://www.adzuna.fr/details/5961246347?utm_medium=api&utm_source=40fef500) | Ludogram | La-Madeleine, Lille | 2026-11-11 | 2026-11-24 | Adzuna |
 | ★★★ | [STAGE DE FIN D'Étude H/F : LEVEL ARTIST FERROVIAIRE](https://www.adzuna.fr/details/5976856046?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★ | [CLO 3D Artist (Freelance)](https://jooble.org/away/655185292735277575?p=1&pos=1&rgn=55157&cid=24876&ckey=3D+artist&jobAge=291&brelb=15&scr=373.40234&bscr=373.40234&aq=3099767650761830110&elckey=-4238613920008761794) | Dreamwear | Remote (remoto) | 2026-11-12 | 2026-11-24 | Jooble |
 | ★★★ | [3D Artist](https://jooble.org/away/-2978288591555245417?p=1&pos=2&rgn=55157&cid=24876&ckey=3D+artist&jobAge=51&brelb=10&scr=344.53214&bscr=344.53214&aq=3099767650761830110&elckey=-4238613920008761794) | Pulse Games | New York, NY (remoto) | 2026-11-22 | 2026-11-24 | Jooble |
@@ -82,4 +82,7 @@ Actualizado: 2026-12-02 · 79 ofertas de los últimos 21 días.
 | ★★★ | [Vehicle / Hard-Surface Concept & 3D Artist](https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist) | Mad Mabel | CET ± 4 hours | 2026-11-17 | 2026-12-01 | Work With Indies |
 | ★★★ | [3D Generalist](https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist) | lovingly sourced | PT ± 3 hours | 2026-11-14 | 2026-12-01 | Work With Indies |
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
+| ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
+| ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
 | ★★ | [3D Artist (Stories LifeTM)](https://www.adzuna.es/details/5962966405?utm_medium=api&utm_source=40fef500) | SUBARA SG Ltd. | España | 2026-11-12 | 2026-11-24 | Adzuna |
+| ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
