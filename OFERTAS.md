@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-03 · 82 ofertas de los últimos 21 días.
+Actualizado: 2026-12-03 · 85 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Actualizado: 2026-12-03 · 82 ofertas de los últimos 21 días.
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.linkedin.com/jobs/view/4495445212) | Rheinmetall | Bremen, Bremen, Germany | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★★ | [Unreal Engine – Environment Artist (m/w/d)](https://de.indeed.com/viewjob?jk=6b9819f6c4ad7cbf) | Rheinmetall | Bremen, HB, Germany | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/details/5986779165?utm_medium=api&utm_source=40fef500) | Rheinmetall Electronics GmbH | Bremen, Deutschland | 2026-12-02 | 2026-12-03 | Adzuna |
+| ★★★★ | [3D Environment Artist - Talent Pool (MEA)](https://www.linkedin.com/jobs/view/4495341600) | Side | Bucharest, Bucharest, Romania | 2026-12-01 | 2026-12-03 | Linkedin |
 | ★★★ | [Level Artist](https://pl.indeed.com/viewjob?jk=895adf6a4c07ed8c) | TECHLAND (en tu lista) | Wrocław, DO, Poland | 2026-11-12 | 2026-11-24 | Indeed |
 | ★★★ | [Game Artist - Paper.io 2](https://www.linkedin.com/jobs/view/4446350993) | Voodoo | Barcelona, Catalonia, Spain | 2026-11-14 | 2026-11-24 | Linkedin |
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
@@ -84,5 +85,7 @@ Actualizado: 2026-12-03 · 82 ofertas de los últimos 21 días.
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
+| ★★★ | [Game Artist (F/H)](https://www.linkedin.com/jobs/view/4472746394) | 52 Entertainment | Greater Paris Metropolitan Region | 2026-11-20 | 2026-12-03 | Linkedin |
+| ★★★ | [Praktikum 3D Art (m/w/d)](https://www.adzuna.de/details/5987940353?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-12-03 | 2026-12-03 | Adzuna |
 | ★★ | [3D Artist (Stories LifeTM)](https://www.adzuna.es/details/5962966405?utm_medium=api&utm_source=40fef500) | SUBARA SG Ltd. | España | 2026-11-12 | 2026-11-24 | Adzuna |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
