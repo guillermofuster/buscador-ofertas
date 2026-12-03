@@ -23,12 +23,19 @@ jobspy:
     - {location: "Germany", country: "germany"}
     - {location: "Netherlands", country: "netherlands"}
     - {location: "Sweden", country: "sweden"}
+    - {location: "Ireland", country: "ireland"}
+    - {location: "France", country: "france"}
+    - {location: "Portugal", country: "portugal"}
+    - {location: "Czech Republic", country: "czech republic"}
+    - {location: "Finland", country: "finland"}
+    - {location: "Denmark", country: "denmark"}
+    - {location: "Romania", country: "romania"}
     - {location: "European Union", country: "spain", remoto: true}
     # country = país de Indeed; "worldwide" ya no es válido en JobSpy
 
 # Adzuna: códigos de país (https://developer.adzuna.com)
 adzuna:
-  paises: ["pl", "es", "de", "nl", "fr", "it", "at", "be"]
+  paises: ["pl", "es", "de", "nl", "fr", "it", "at", "be", "ch"]
 
 # Portales de empleo de videojuegos (true = se buscan, false = no)
 # ArtStation, Hitmarker y XPGameJobs no se pueden leer desde un servidor (bloqueo o páginas hechas con JavaScript).
@@ -54,7 +61,7 @@ estudios_vigilados:
 
 # Jooble: ubicaciones de texto libre
 jooble:
-  ubicaciones: ["Poland", "Spain", "Germany", "Netherlands"]
+  ubicaciones: ["Poland", "Spain", "Germany", "Netherlands", "Ireland", "France", "Portugal", "Czech Republic", "Finland", "Denmark", "Sweden"]
 
 filtros:
   # El título debe contener al menos una de estas expresiones (sin mayúsculas)
@@ -71,6 +78,8 @@ filtros:
     - "3d generalist"
     - "3d modeler"
     - "3d modeller"
+    - "junior artist"
+    - "art intern"
     - "environment modeler"
     - "environment modeller"
     - "prop modeler"
@@ -94,19 +103,19 @@ filtros:
     - "manager"
     - "staff"
     - "expert"
-    - "animator"
-    - "animation"
-    - "technical artist"
     - "concept"
     - "2d"
     - "ui"
     - "ux"
     - "vfx"
+    - "unpaid"
+    - "animator"
+    - "animation"
+    - "technical artist"
+    - "tech artist"
     - "character"
     - "lighting"
     - "rigger"
-    - "unpaid"
-    - "internship"
   # Si la descripción o la empresa contiene algo de esto, se descarta
   sector_excluye:
     - "casino"
