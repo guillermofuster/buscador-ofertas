@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-04 · 81 ofertas de los últimos 21 días.
+Actualizado: 2026-12-05 · 81 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,6 @@ Actualizado: 2026-12-04 · 81 ofertas de los últimos 21 días.
 | ★★★★★ | [Junior 3D Artist](https://se.indeed.com/viewjob?jk=ab4eeeb0a985c1e0) | Neon Giant AB (en tu lista) | Uppsala, C, Sweden | 2026-11-26 | 2026-12-03 | Indeed |
 | ★★★★ | [Remote 3D Vehicle Artist for Mobile Racing](https://www.adzuna.es/details/5973970914?utm_medium=api&utm_source=40fef500) | Jobgether | España | 2026-11-21 | 2026-11-24 | Adzuna |
 | ★★★★ | [STAGE DE FIN D'ÉTUDE H/F : ENVIRONMENT ARTIST 3D FERROVIAIRE](https://www.adzuna.fr/details/5976856021?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
-| ★★★★ | [3D Environment Artist H/F (Projet non annoncé)](https://www.adzuna.fr/details/5964192900?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Talence, Bordeaux | 2026-11-13 | 2026-11-24 | Adzuna |
 | ★★★★ | [3D Artist](https://jooble.org/away/546775395781870915?p=1&pos=20&rgn=55157&cid=24876&ckey=3D+artist&jobAge=27&brelb=100&scr=302.31384&bscr=302.31384&aq=3099767650761830110&elckey=-4238613920008761794) | 24 Seven Talent | Los Angeles, CA (remoto) | 2026-11-23 | 2026-11-24 | Jooble |
 | ★★★★ | [Environment Artist](https://jooble.org/away/-118756399028214653?p=1&pos=2&rgn=55157&cid=24876&ckey=environment+artist&jobAge=27&brelb=10&scr=414.9052&bscr=414.9052&aq=6268472249446129900&elckey=-7639652411686398128) | Half Mermaid Productions | United States (remoto) | 2026-11-23 | 2026-11-24 | Jooble |
 | ★★★★ | [Environment Artist - STARCRAFT](https://jooble.org/away/8400799249695878077?p=1&pos=3&rgn=55157&cid=24876&ckey=environment+artist&jobAge=99&brelb=100&scr=374.65323&bscr=374.65323&aq=6268472249446129900&elckey=-7639652411686398128) | Blizzard Entertainment | Irvine, CA (remoto) | 2026-11-20 | 2026-11-24 | Jooble |
@@ -20,7 +19,6 @@ Actualizado: 2026-12-04 · 81 ofertas de los últimos 21 días.
 | ★★★★ | [Remote Environment Artist - Unreal World Builder](https://jooble.org/away/6234897591452992436?p=1&pos=9&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=100&scr=253.14294&bscr=253.14294&aq=6268472249446129900&elckey=-7639652411686398128) | Half Mermaid Productions | New York, NY (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★ | [3D Environment Artist - Talent Pool (2026 Opportunities)](https://jooble.org/away/8650770906522580435?p=1&pos=10&rgn=55157&cid=24876&ckey=environment+artist&jobAge=171&brelb=15&scr=156.37836&bscr=156.37836&aq=6268472249446129900&elckey=-7639652411686398128) | Liquid Development | Portland, OR (remoto) | 2026-11-17 | 2026-11-24 | Jooble |
 | ★★★★ | [Junior 3D Artist - Remote + Equity + Mentorship](https://jooble.org/away/7101936931091284462?p=1&pos=1&rgn=55157&cid=24876&ckey=junior+3D+artist&jobAge=99&brelb=100&scr=840.26904&bscr=840.26904&aq=6476493620312222695&elckey=2494469574589074853) | Citadel | Santa Rosa, CA (remoto) | 2026-11-20 | 2026-11-24 | Jooble |
-| ★★★★ | [3D Environment Artist](https://www.linkedin.com/jobs/view/4489571532) | Pixel Movement | European Union (remoto) | 2026-11-13 | 2026-11-25 | Linkedin |
 | ★★★★ | [Freelance 3D Asset Artist (Unreal Engine 5)](https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job) | Promorte Games | Remoto (remoto) | 2026-11-22 | 2026-11-25 | RemoteGameJobs |
 | ★★★★ | [Environment Artist – Open Application / Artiste de l'environnement- candidature libre](https://gamejobs.co/Environment-Artist-Open-Application-Artiste-de-l-environnement-candidature-libre-at-Larian-Studios) | Larian Studios (en tu lista) | Les Mamelles, Seychelles | ? | 2026-11-25 | GameJobs.co |
 | ★★★★ | [Artista de Entornos (Environment Artist)](https://www.linkedin.com/jobs/view/4493442840) | El Ranchito (en tu lista) | Madrid, Community of Madrid, Spain | 2026-11-25 | 2026-11-26 | Linkedin |
@@ -34,6 +32,7 @@ Actualizado: 2026-12-04 · 81 ofertas de los últimos 21 días.
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/details/5986779165?utm_medium=api&utm_source=40fef500) | Rheinmetall Electronics GmbH | Bremen, Deutschland | 2026-12-02 | 2026-12-03 | Adzuna |
 | ★★★★ | [3D Environment Artist - Talent Pool (MEA)](https://www.linkedin.com/jobs/view/4495341600) | Side | Bucharest, Bucharest, Romania | 2026-12-01 | 2026-12-03 | Linkedin |
 | ★★★★ | [Game Artist](https://www.linkedin.com/jobs/view/4497396272) | Aristocrat | Cracow, Małopolskie, Poland | 2026-12-04 | 2026-12-04 | Linkedin |
+| ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5989937515?se=oujWWsPw8RGeBt23hAuzJg&utm_medium=api&utm_source=40fef500&v=56B968AA362C1E9A6B1F233E602C301B0288B9DF) | The BIG Jobsite | Deutschland | 2026-12-04 | 2026-12-05 | Adzuna |
 | ★★★ | [Game Artist - Paper.io 2](https://www.linkedin.com/jobs/view/4446350993) | Voodoo | Barcelona, Catalonia, Spain | 2026-11-14 | 2026-11-24 | Linkedin |
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4492117451) | Jobgether | Germany | 2026-11-19 | 2026-11-24 | Linkedin |
@@ -84,4 +83,5 @@ Actualizado: 2026-12-04 · 81 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5988327513?utm_medium=api&utm_source=40fef500) | Redeev Srl | Milano, Provincia di Milano | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist - Visualizer - Grafico 3D - Rendering](https://www.adzuna.it/details/5988326671?utm_medium=api&utm_source=40fef500) | Smabits | Verona, Provincia di Verona | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist / 3D Generalist (f/m/d)](https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive) | Aesir Interactive (en tu lista) | Remote (remoto) | 2026-12-04 | 2026-12-04 | GameJobs.co |
+| ★★★ | [Messedesigner- 3D Artist - 3D Designer (m/w/d) im Innenausbau und Messebau - In 3 Minuten erfolgreich bewerben](https://www.adzuna.de/land/ad/5968104686?se=5PBMWcPw8RGNz-A3BCDSqg&utm_medium=api&utm_source=40fef500&v=D92BD5AF8DA766C6CD3804C1DC305EB4AE5666FE) | ZENIT-Messebau GmbH | Deutschland | 2026-11-16 | 2026-12-05 | Adzuna |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
