@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-05 · 81 ofertas de los últimos 21 días.
+Actualizado: 2026-12-06 · 82 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Actualizado: 2026-12-05 · 81 ofertas de los últimos 21 días.
 | ★★★★ | [3D Environment Artist - Talent Pool (MEA)](https://www.linkedin.com/jobs/view/4495341600) | Side | Bucharest, Bucharest, Romania | 2026-12-01 | 2026-12-03 | Linkedin |
 | ★★★★ | [Game Artist](https://www.linkedin.com/jobs/view/4497396272) | Aristocrat | Cracow, Małopolskie, Poland | 2026-12-04 | 2026-12-04 | Linkedin |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5989937515?se=oujWWsPw8RGeBt23hAuzJg&utm_medium=api&utm_source=40fef500&v=56B968AA362C1E9A6B1F233E602C301B0288B9DF) | The BIG Jobsite | Deutschland | 2026-12-04 | 2026-12-05 | Adzuna |
-| ★★★ | [Game Artist - Paper.io 2](https://www.linkedin.com/jobs/view/4446350993) | Voodoo | Barcelona, Catalonia, Spain | 2026-11-14 | 2026-11-24 | Linkedin |
+| ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5991458142?se=0EJdr4zx8RGd66TepZIIPg&utm_medium=api&utm_source=40fef500&v=B7EEA709FDD1D8A81062553B945CA6EB17E4C985) | Maschinen- und Anlagenbau Karriere | Deutschland | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4492117451) | Jobgether | Germany | 2026-11-19 | 2026-11-24 | Linkedin |
 | ★★★ | [Range Creator/ 3D Artist](https://se.indeed.com/viewjob?jk=9f7d036f132dc4bd) | incluso | Malmö, M, Sweden | 2026-11-23 | 2026-11-24 | Indeed |
@@ -73,7 +73,6 @@ Actualizado: 2026-12-05 · 81 ofertas de los últimos 21 días.
 | ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [3D Generalist Artist (Stylized / Mobile Games)](https://www.linkedin.com/jobs/view/4494589812) | Game Companies | Tallinn, Harjumaa, Estonia (remoto) | 2026-11-24 | 2026-12-01 | Linkedin |
 | ★★★ | [Vehicle / Hard-Surface Concept & 3D Artist](https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist) | Mad Mabel | CET ± 4 hours | 2026-11-17 | 2026-12-01 | Work With Indies |
-| ★★★ | [3D Generalist](https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist) | lovingly sourced | PT ± 3 hours | 2026-11-14 | 2026-12-01 | Work With Indies |
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
@@ -84,4 +83,6 @@ Actualizado: 2026-12-05 · 81 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist - Visualizer - Grafico 3D - Rendering](https://www.adzuna.it/details/5988326671?utm_medium=api&utm_source=40fef500) | Smabits | Verona, Provincia di Verona | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist / 3D Generalist (f/m/d)](https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive) | Aesir Interactive (en tu lista) | Remote (remoto) | 2026-12-04 | 2026-12-04 | GameJobs.co |
 | ★★★ | [Messedesigner- 3D Artist - 3D Designer (m/w/d) im Innenausbau und Messebau - In 3 Minuten erfolgreich bewerben](https://www.adzuna.de/land/ad/5968104686?se=5PBMWcPw8RGNz-A3BCDSqg&utm_medium=api&utm_source=40fef500&v=D92BD5AF8DA766C6CD3804C1DC305EB4AE5666FE) | ZENIT-Messebau GmbH | Deutschland | 2026-11-16 | 2026-12-05 | Adzuna |
+| ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4495188790) | Ovilex Soft | Bucharest, Romania (remoto) | 2026-12-02 | 2026-12-06 | Linkedin |
+| ★★★ | [3D Artist](https://www.adzuna.it/details/5991373868?utm_medium=api&utm_source=40fef500) | Solarparking Srl | Cadorago, Provincia di Como | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
