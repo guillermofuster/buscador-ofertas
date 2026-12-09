@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-08 · 83 ofertas de los últimos 21 días.
+Actualizado: 2026-12-09 · 86 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -18,7 +18,6 @@ Actualizado: 2026-12-08 · 83 ofertas de los últimos 21 días.
 | ★★★★ | [Environment Artist - STARCRAFT](https://jooble.org/away/8400799249695878077?p=1&pos=3&rgn=55157&cid=24876&ckey=environment+artist&jobAge=99&brelb=100&scr=374.65323&bscr=374.65323&aq=6268472249446129900&elckey=-7639652411686398128) | Blizzard Entertainment | Irvine, CA (remoto) | 2026-11-20 | 2026-11-24 | Jooble |
 | ★★★★ | [Environment Artist - GameSim - Talent Pipeline](https://jooble.org/away/8178534915270711864?p=1&pos=5&rgn=55157&cid=24876&ckey=environment+artist&jobAge=123&brelb=10&scr=337.8631&bscr=337.8631&aq=6268472249446129900&elckey=-7639652411686398128) | Keywords Studios | United States (remoto) | 2026-11-19 | 2026-11-24 | Jooble |
 | ★★★★ | [Remote Environment Artist - Unreal World Builder](https://jooble.org/away/6234897591452992436?p=1&pos=9&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=100&scr=253.14294&bscr=253.14294&aq=6268472249446129900&elckey=-7639652411686398128) | Half Mermaid Productions | New York, NY (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
-| ★★★★ | [3D Environment Artist - Talent Pool (2026 Opportunities)](https://jooble.org/away/8650770906522580435?p=1&pos=10&rgn=55157&cid=24876&ckey=environment+artist&jobAge=171&brelb=15&scr=156.37836&bscr=156.37836&aq=6268472249446129900&elckey=-7639652411686398128) | Liquid Development | Portland, OR (remoto) | 2026-11-17 | 2026-11-24 | Jooble |
 | ★★★★ | [Junior 3D Artist - Remote + Equity + Mentorship](https://jooble.org/away/7101936931091284462?p=1&pos=1&rgn=55157&cid=24876&ckey=junior+3D+artist&jobAge=99&brelb=100&scr=840.26904&bscr=840.26904&aq=6476493620312222695&elckey=2494469574589074853) | Citadel | Santa Rosa, CA (remoto) | 2026-11-20 | 2026-11-24 | Jooble |
 | ★★★★ | [Freelance 3D Asset Artist (Unreal Engine 5)](https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job) | Promorte Games | Remoto (remoto) | 2026-11-22 | 2026-11-25 | RemoteGameJobs |
 | ★★★★ | [Environment Artist – Open Application / Artiste de l'environnement- candidature libre](https://gamejobs.co/Environment-Artist-Open-Application-Artiste-de-l-environnement-candidature-libre-at-Larian-Studios) | Larian Studios (en tu lista) | Les Mamelles, Seychelles | ? | 2026-11-25 | GameJobs.co |
@@ -37,10 +36,10 @@ Actualizado: 2026-12-08 · 83 ofertas de los últimos 21 días.
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5991458142?se=0EJdr4zx8RGd66TepZIIPg&utm_medium=api&utm_source=40fef500&v=B7EEA709FDD1D8A81062553B945CA6EB17E4C985) | Maschinen- und Anlagenbau Karriere | Deutschland | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★★★ | [3D POS Designer / Grafik 3D POS](https://www.linkedin.com/jobs/view/4497410335) | UNIQUE JOB Sp. z o.o. | Warsaw, Mazowieckie, Poland | 2026-12-08 | 2026-12-08 | Linkedin |
 | ★★★★ | [Generalist Environment Artist](https://www.linkedin.com/jobs/view/4496848125) | Jobgether | Spain | 2026-12-08 | 2026-12-08 | Linkedin |
-| ★★★ | [Level Artist](https://www.linkedin.com/jobs/view/4491442585) | Side | Spain | 2026-11-17 | 2026-11-24 | Linkedin |
+| ★★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist) (F/H/NB)](https://www.linkedin.com/jobs/view/4497979885) | QUANTIC DREAM | Paris, Île-de-France, France | 2026-12-09 | 2026-12-09 | Linkedin |
+| ★★★★ | [Junior 3D Artist](https://www.adzuna.it/details/5996290320?utm_medium=api&utm_source=40fef500) | ZURU Tech | Modena, Provincia di Modena | 2026-12-09 | 2026-12-09 | Adzuna |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4492117451) | Jobgether | Germany | 2026-11-19 | 2026-11-24 | Linkedin |
 | ★★★ | [Range Creator/ 3D Artist](https://se.indeed.com/viewjob?jk=9f7d036f132dc4bd) | incluso | Malmö, M, Sweden | 2026-11-23 | 2026-11-24 | Indeed |
-| ★★★ | [Pflichtpraktikum - Videospiel 3D Artist (m/w/d)](https://www.adzuna.de/details/5968998518?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-11-17 | 2026-11-24 | Adzuna |
 | ★★★ | [STAGE DE FIN D'Étude H/F : LEVEL ARTIST FERROVIAIRE](https://www.adzuna.fr/details/5976856046?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★ | [3D Artist](https://jooble.org/away/-2978288591555245417?p=1&pos=2&rgn=55157&cid=24876&ckey=3D+artist&jobAge=51&brelb=10&scr=344.53214&bscr=344.53214&aq=3099767650761830110&elckey=-4238613920008761794) | Pulse Games | New York, NY (remoto) | 2026-11-22 | 2026-11-24 | Jooble |
 | ★★★ | [3D Artist](https://jooble.org/away/-597357368710677251?p=1&pos=4&rgn=55157&cid=24876&ckey=3D+artist&jobAge=99&brelb=10&scr=338.92987&bscr=338.92987&aq=3099767650761830110&elckey=-4238613920008761794) | Elyzio | United States (remoto) | 2026-11-20 | 2026-11-24 | Jooble |
@@ -73,7 +72,6 @@ Actualizado: 2026-12-08 · 83 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5981985215?utm_medium=api&utm_source=40fef500) | DAY 4 NIGHT PRODUCTIONS SRL | Milano, Provincia di Milano | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [3D Generalist Artist (Stylized / Mobile Games)](https://www.linkedin.com/jobs/view/4494589812) | Game Companies | Tallinn, Harjumaa, Estonia (remoto) | 2026-11-24 | 2026-12-01 | Linkedin |
-| ★★★ | [Vehicle / Hard-Surface Concept & 3D Artist](https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist) | Mad Mabel | CET ± 4 hours | 2026-11-17 | 2026-12-01 | Work With Indies |
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
@@ -86,4 +84,9 @@ Actualizado: 2026-12-08 · 83 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4495188790) | Ovilex Soft | Bucharest, Romania (remoto) | 2026-12-02 | 2026-12-06 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5991373868?utm_medium=api&utm_source=40fef500) | Solarparking Srl | Cadorago, Provincia di Como | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★★ | [3D Artist (m/w/d)](https://de.indeed.com/viewjob?jk=2ada45c7c9157ed8) | MAGNOLIA HOME | Bremen, HB, Germany | 2026-12-07 | 2026-12-08 | Indeed |
+| ★★★ | [3D Generalist](https://www.linkedin.com/jobs/view/4496889861) | APG Event Productions | Athens Metropolitan Area (remoto) | 2026-12-09 | 2026-12-09 | Linkedin |
+| ★★★ | [Remote Game Environment Artist – Dark Fantasy Worlds](https://www.adzuna.es/details/5995893923?utm_medium=api&utm_source=40fef500) | Side | España | 2026-12-09 | 2026-12-09 | Adzuna |
+| ★★★ | [Motion Designer / 3D Artist (m/w/d)](https://www.adzuna.de/details/5995993304?utm_medium=api&utm_source=40fef500) | Light Art Studios GmbH | Hamburg-Altstadt, Hamburg | 2026-12-09 | 2026-12-09 | Adzuna |
+| ★★★ | [3D Artist](https://www.adzuna.it/details/5996295340?utm_medium=api&utm_source=40fef500) | MG Servizi di Ingegneria Srl | Roma, Provincia di Roma | 2026-12-09 | 2026-12-09 | Adzuna |
+| ★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist ) (F/H/NB)](https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream) | Quantic Dream | Paris, France | 2026-12-09 | 2026-12-09 | GameJobs.co |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
