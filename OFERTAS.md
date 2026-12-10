@@ -1,10 +1,9 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-09 · 86 ofertas de los últimos 21 días.
+Actualizado: 2026-12-10 · 88 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
-| ★★★★★ | [3D Environment Artist & Level Designer](https://www.linkedin.com/jobs/view/4492007178) | ScapeTheGame | Stockholm, Stockholm County, Sweden | 2026-11-18 | 2026-11-24 | Linkedin |
 | ★★★★★ | [Environment Artist](https://www.adzuna.es/details/5972391311?utm_medium=api&utm_source=40fef500) | Bespoke Pixel | Barcelona | 2026-11-20 | 2026-11-24 | Adzuna |
 | ★★★★★ | [Expression of Interest - Unreal Environment Artist](https://jooble.org/away/9006308551365417458?p=1&pos=1&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=10&scr=419.5437&bscr=419.5437&aq=6268472249446129900&elckey=-7639652411686398128) | AGBO | Los Angeles, CA (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★★ | [3D Environment Artist](https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job) | Sperasoft (en tu lista) | Remoto (remoto) | 2026-11-25 | 2026-11-25 | RemoteGameJobs |
@@ -38,6 +37,8 @@ Actualizado: 2026-12-09 · 86 ofertas de los últimos 21 días.
 | ★★★★ | [Generalist Environment Artist](https://www.linkedin.com/jobs/view/4496848125) | Jobgether | Spain | 2026-12-08 | 2026-12-08 | Linkedin |
 | ★★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist) (F/H/NB)](https://www.linkedin.com/jobs/view/4497979885) | QUANTIC DREAM | Paris, Île-de-France, France | 2026-12-09 | 2026-12-09 | Linkedin |
 | ★★★★ | [Junior 3D Artist](https://www.adzuna.it/details/5996290320?utm_medium=api&utm_source=40fef500) | ZURU Tech | Modena, Provincia di Modena | 2026-12-09 | 2026-12-09 | Adzuna |
+| ★★★★ | [Freelance 3D Artist - Blender](https://www.adzuna.nl/details/5998203252?utm_medium=api&utm_source=40fef500) | Random Studio | Oud Zuid, Amsterdam | 2026-12-10 | 2026-12-10 | Adzuna |
+| ★★★★ | [3D Generalist Amsterdam](https://www.adzuna.nl/details/5997486956?utm_medium=api&utm_source=40fef500) | Wenneker Group | Nederland | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4492117451) | Jobgether | Germany | 2026-11-19 | 2026-11-24 | Linkedin |
 | ★★★ | [Range Creator/ 3D Artist](https://se.indeed.com/viewjob?jk=9f7d036f132dc4bd) | incluso | Malmö, M, Sweden | 2026-11-23 | 2026-11-24 | Indeed |
 | ★★★ | [STAGE DE FIN D'Étude H/F : LEVEL ARTIST FERROVIAIRE](https://www.adzuna.fr/details/5976856046?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
@@ -89,4 +90,5 @@ Actualizado: 2026-12-09 · 86 ofertas de los últimos 21 días.
 | ★★★ | [Motion Designer / 3D Artist (m/w/d)](https://www.adzuna.de/details/5995993304?utm_medium=api&utm_source=40fef500) | Light Art Studios GmbH | Hamburg-Altstadt, Hamburg | 2026-12-09 | 2026-12-09 | Adzuna |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5996295340?utm_medium=api&utm_source=40fef500) | MG Servizi di Ingegneria Srl | Roma, Provincia di Roma | 2026-12-09 | 2026-12-09 | Adzuna |
 | ★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist ) (F/H/NB)](https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream) | Quantic Dream | Paris, France | 2026-12-09 | 2026-12-09 | GameJobs.co |
+| ★★★ | [Motion Designer / 3D Artist](https://dk.indeed.com/viewjob?jk=73888d88154de796) | WPP Production | København, D84, Denmark | 2026-12-09 | 2026-12-10 | Indeed |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
