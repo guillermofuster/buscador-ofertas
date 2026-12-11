@@ -2127,5 +2127,40 @@
   "encaje": 4,
   "encontrada": "2026-12-10",
   "anios": null
+ },
+ "94d31e552f0b0642af4d": {
+  "empresa": "Confecciones Jaf S L",
+  "puesto": "(Artista 3D) num Estúdio de Jogos Indie",
+  "url": "https://pt.indeed.com/viewjob?jk=7db8a7ff7200c5ac",
+  "fuente": "Indeed",
+  "pais": "Portugal",
+  "ubicacion": "Guimarães, P03, Portugal",
+  "remoto": true,
+  "publicada": "2026-12-11",
+  "descripcion": "Somos uma pequena equipa de desenvolvimento independente, unida por um objetivo comum: criar jogos envolventes, atmosféricos e memoráveis. Acreditamos que, mesmo com uma equipa pequena em que cada membro é verdadeiramente apaixonado pelo que faz , é possível produzir um projeto de grande qualidade. Atualmente, estamos a trabalhar intensamente no nosso próprio jogo independente. O nosso principal objetivo é construir um universo único um mundo que não seja apenas visualmente impressionante, mas que também consiga transmitir atmosferas, emoções e a essência da experiência proposta. Damos grande ênfase aos detalhes do ambiente, ao design das personagens, à iluminação, aos materiais e à visão artística geral do projeto. Para nós, é fundamental que cada objeto do jogo tenha um propósito claro e se integre harmoniosamente no mundo criado. Estamos à procura de um(a) artista 3D talentoso(a) e entusiasmado(a) para integrar a nossa equipa, contribuir para o desenvolvimento do jogo e ajudar-nos a criar algo realmente cativante.\n\nAs suas responsabilidades incluirão: Criar modelos 3D de alta qualidade para objetos, itens de interiores, elementos ambientais e outros recursos (assets) necessários. Desenvolver modelos para diversos locais do jogo, incluindo construções, elementos naturais e artigos decorativos. Criar e configurar texturas, materiais e superfícies para os modelos 3D. Refinar os detalhes dos objetos, com foco na forma, nas proporções e no apelo visual. Preparar os modelos finalizados para integração no motor (motor) do jogo. Otimizar os recursos (assets) do jogo, tendo em conta os requisitos de desempenho e as limitações técnicas. Colaborar com outros membros da equipa, discutir decisões artísticas e contribuir com as suas próprias ideias. Ajustar os modelos existentes com base no feedback da equipa, sempre que necessário. Garantir um estilo visual consistente em todos os elementos criados para o jogo.\n\nBenefícios:\n\n* Formação Linguística Fornecida\n* Seguro de vida\n* Seguro saúde\n* Trabalho remoto\n\nLocalização do trabalho: Presencial",
+  "salario": null,
+  "candidatura_url": null,
+  "en_lista": false,
+  "id": "94d31e552f0b0642af4d",
+  "encaje": 3,
+  "encontrada": "2026-12-11",
+  "anios": null
+ },
+ "844e5d1c7ef72570531e": {
+  "empresa": "New Moon Production",
+  "puesto": "3D Game Artist - Freelance",
+  "url": "https://gamejobs.co/3D-Game-Artist-Freelance-at-New-Moon-Production",
+  "fuente": "GameJobs.co",
+  "pais": "Remote",
+  "ubicacion": "Remote",
+  "remoto": true,
+  "publicada": "2026-12-11",
+  "descripcion": "",
+  "salario": null,
+  "en_lista": false,
+  "id": "844e5d1c7ef72570531e",
+  "encaje": 3,
+  "encontrada": "2026-12-11",
+  "anios": null
  }
 }
