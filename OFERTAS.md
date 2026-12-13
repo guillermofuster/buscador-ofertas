@@ -1,19 +1,17 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-12 · 82 ofertas de los últimos 21 días.
+Actualizado: 2026-12-13 · 83 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
-| ★★★★★ | [Expression of Interest - Unreal Environment Artist](https://jooble.org/away/9006308551365417458?p=1&pos=1&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=10&scr=419.5437&bscr=419.5437&aq=6268472249446129900&elckey=-7639652411686398128) | AGBO | Los Angeles, CA (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★★ | [3D Environment Artist](https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job) | Sperasoft (en tu lista) | Remoto (remoto) | 2026-11-25 | 2026-11-25 | RemoteGameJobs |
 | ★★★★★ | [Junior Environment Artist](https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500) | Milestone (en tu lista) | Milano, Provincia di Milano | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★★★ | [Junior 3D Artist](https://se.indeed.com/viewjob?jk=ab4eeeb0a985c1e0) | Neon Giant AB (en tu lista) | Uppsala, C, Sweden | 2026-11-26 | 2026-12-03 | Indeed |
 | ★★★★★ | [Prop Artist](https://dk.indeed.com/viewjob?jk=31e6e82cf09f558d) | PlayDead | København, D84, Denmark | 2026-12-07 | 2026-12-08 | Indeed |
-| ★★★★ | [Remote 3D Vehicle Artist for Mobile Racing](https://www.adzuna.es/details/5973970914?utm_medium=api&utm_source=40fef500) | Jobgether | España | 2026-11-21 | 2026-11-24 | Adzuna |
+| ★★★★★ | [3D Environment & Prop Artist](https://www.linkedin.com/jobs/view/4501717838) | CrossTalent | Cyprus (remoto) | 2026-12-12 | 2026-12-13 | Linkedin |
 | ★★★★ | [STAGE DE FIN D'ÉTUDE H/F : ENVIRONMENT ARTIST 3D FERROVIAIRE](https://www.adzuna.fr/details/5976856021?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★★ | [3D Artist](https://jooble.org/away/546775395781870915?p=1&pos=20&rgn=55157&cid=24876&ckey=3D+artist&jobAge=27&brelb=100&scr=302.31384&bscr=302.31384&aq=3099767650761830110&elckey=-4238613920008761794) | 24 Seven Talent | Los Angeles, CA (remoto) | 2026-11-23 | 2026-11-24 | Jooble |
 | ★★★★ | [Environment Artist](https://jooble.org/away/-118756399028214653?p=1&pos=2&rgn=55157&cid=24876&ckey=environment+artist&jobAge=27&brelb=10&scr=414.9052&bscr=414.9052&aq=6268472249446129900&elckey=-7639652411686398128) | Half Mermaid Productions | United States (remoto) | 2026-11-23 | 2026-11-24 | Jooble |
-| ★★★★ | [Remote Environment Artist - Unreal World Builder](https://jooble.org/away/6234897591452992436?p=1&pos=9&rgn=55157&cid=24876&ckey=environment+artist&jobAge=75&brelb=100&scr=253.14294&bscr=253.14294&aq=6268472249446129900&elckey=-7639652411686398128) | Half Mermaid Productions | New York, NY (remoto) | 2026-11-21 | 2026-11-24 | Jooble |
 | ★★★★ | [Freelance 3D Asset Artist (Unreal Engine 5)](https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job) | Promorte Games | Remoto (remoto) | 2026-11-22 | 2026-11-25 | RemoteGameJobs |
 | ★★★★ | [Environment Artist – Open Application / Artiste de l'environnement- candidature libre](https://gamejobs.co/Environment-Artist-Open-Application-Artiste-de-l-environnement-candidature-libre-at-Larian-Studios) | Larian Studios (en tu lista) | Les Mamelles, Seychelles | ? | 2026-11-25 | GameJobs.co |
 | ★★★★ | [Artista de Entornos (Environment Artist)](https://www.linkedin.com/jobs/view/4493442840) | El Ranchito (en tu lista) | Madrid, Community of Madrid, Spain | 2026-11-25 | 2026-11-26 | Linkedin |
@@ -36,6 +34,7 @@ Actualizado: 2026-12-12 · 82 ofertas de los últimos 21 días.
 | ★★★★ | [Freelance 3D Artist - Blender](https://www.adzuna.nl/details/5998203252?utm_medium=api&utm_source=40fef500) | Random Studio | Oud Zuid, Amsterdam | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★★ | [3D Generalist Amsterdam](https://www.adzuna.nl/details/5997486956?utm_medium=api&utm_source=40fef500) | Wenneker Group | Nederland | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★★ | [3D Environment Artist](https://gamejobs.co/3D-Environment-Artist-at-Streamline-Games-9421) | Streamline Games |  | ? | 2026-12-12 | GameJobs.co |
+| ★★★★ | [3D Generalist — Full CGI Pipeline (C4D/Redshift/AE) / Flexible Schedule](https://www.adzuna.nl/land/ad/6001798075?se=fFJ52j338RGSCe0hnxOY1A&utm_medium=api&utm_source=40fef500&v=67E395705176382291AB872EAF0D7873CEA55954) | Wenneker Group | Nederland | 2026-12-13 | 2026-12-13 | Adzuna |
 | ★★★ | [Range Creator/ 3D Artist](https://se.indeed.com/viewjob?jk=9f7d036f132dc4bd) | incluso | Malmö, M, Sweden | 2026-11-23 | 2026-11-24 | Indeed |
 | ★★★ | [STAGE DE FIN D'Étude H/F : LEVEL ARTIST FERROVIAIRE](https://www.adzuna.fr/details/5976856046?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★ | [3D Artist](https://jooble.org/away/-2978288591555245417?p=1&pos=2&rgn=55157&cid=24876&ckey=3D+artist&jobAge=51&brelb=10&scr=344.53214&bscr=344.53214&aq=3099767650761830110&elckey=-4238613920008761794) | Pulse Games | New York, NY (remoto) | 2026-11-22 | 2026-11-24 | Jooble |
@@ -85,4 +84,6 @@ Actualizado: 2026-12-12 · 82 ofertas de los últimos 21 días.
 | ★★★ | [3D Game Artist - Freelance](https://gamejobs.co/3D-Game-Artist-Freelance-at-New-Moon-Production) | New Moon Production | Remote (remoto) | 2026-12-11 | 2026-12-11 | GameJobs.co |
 | ★★★ | [Vmt 3D Artist](https://www.adzuna.it/details/6001490092?utm_medium=api&utm_source=40fef500) | TXT e-solutions SPA | Cologno Monzese, Provincia di Milano | 2026-12-12 | 2026-12-12 | Adzuna |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/6001489177?utm_medium=api&utm_source=40fef500) | Gascon Group | Como, Provincia di Como | 2026-12-12 | 2026-12-12 | Adzuna |
+| ★★★ | [3D Artist (Fi)](https://www.adzuna.it/details/6002758981?utm_medium=api&utm_source=40fef500) | azienda/studio: Archea Associati | Firenze, Provincia di Firenze | 2026-12-13 | 2026-12-13 | Adzuna |
+| ★★★ | [3D Artist](https://www.adzuna.it/details/6002758731?utm_medium=api&utm_source=40fef500) | TXT e-solutions SPA | Cologno Monzese, Provincia di Milano | 2026-12-13 | 2026-12-13 | Adzuna |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
