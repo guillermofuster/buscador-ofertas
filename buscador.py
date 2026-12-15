@@ -1,8 +1,9 @@
-"""Buscador de ofertas de arte 3D para videojuegos (JobSpy + Adzuna + Jooble + portales de videojuegos + webs de estudios).
+"""Buscador de ofertas de arte 3D para videojuegos (JobSpy + portales de videojuegos + APIs de empleo + webs de estudios).
 
 Uso: python buscador.py
 Claves (variables de entorno, opcionales):
-  ADZUNA_APP_ID, ADZUNA_APP_KEY, JOOBLE_KEY
+  ADZUNA_APP_ID, ADZUNA_APP_KEY, JOOBLE_KEY (solo si están activados en config)
+  NTFY_TOPIC (para recibir avisos en el móvil con la app ntfy)
 Salida:
   datos/ofertas.json   todas las ofertas vistas (histórico, sin repetir)
   datos/nuevas.json    las que aparecieron en esta ejecución
@@ -109,6 +110,9 @@ def buscar_jobspy(cfg) -> list[dict]:
 
 
 def buscar_adzuna(cfg) -> list[dict]:
+    if not (cfg.get("fuentes") or {}).get("adzuna", True):
+        log("Adzuna desactivado en config")
+        return []
     app_id, app_key = os.getenv("ADZUNA_APP_ID"), os.getenv("ADZUNA_APP_KEY")
     if not (app_id and app_key):
         log("Adzuna sin claves; se omite")
@@ -140,6 +144,9 @@ def buscar_adzuna(cfg) -> list[dict]:
 
 
 def buscar_jooble(cfg) -> list[dict]:
+    if not (cfg.get("fuentes") or {}).get("jooble", True):
+        log("Jooble desactivado en config")
+        return []
     key = os.getenv("JOOBLE_KEY")
     if not key:
         log("Jooble sin clave; se omite")
@@ -387,6 +394,42 @@ def buscar_estudios(cfg) -> list[dict]:
                                       url=f"https://{slug}.jobs.personio.de/job/{g('id')}",
                                       fuente=f"Web de {nombre}", pais=g("office"), ubicacion=g("office"),
                                       publicada=fecha_iso(g("createdAt")), descripcion=g("value")))
+            elif ats == "teamtailor":
+                x = _get(f"https://{slug}.teamtailor.com/jobs.rss")
+                for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+                    def g(t, it=it):
+                        return _txt((re.search(rf"<{t}>(.*?)</{t}>", it, re.S) or [None, ""])[1])
+                    lugar = ", ".join(v for v in (g("tt:city"), g("tt:country")) if v)
+                    rs = g("remoteStatus").lower()
+                    out.append(oferta(empresa=nombre, puesto=g("title"), url=g("link"),
+                                      fuente=f"Web de {nombre}", pais=g("tt:country"), ubicacion=lugar,
+                                      remoto=rs in ("fully", "hybrid"), publicada=_rss_fecha(g("pubDate")),
+                                      descripcion=g("description")))
+            elif ats == "breezy":
+                d = requests.get(f"https://{slug}.breezy.hr/json", headers=UA_WEB, timeout=30).json()
+                for j in d or []:
+                    loc = j.get("location") or {}
+                    pais = (loc.get("country") or {}).get("name") or ""
+                    out.append(oferta(empresa=nombre, puesto=j.get("name"), url=j.get("url"),
+                                      fuente=f"Web de {nombre}", pais=pais, ubicacion=loc.get("name") or pais,
+                                      remoto=bool(loc.get("is_remote")), publicada=fecha_iso(j.get("published_date"))))
+            elif ats == "recruitee":
+                d = requests.get(f"https://{slug}.recruitee.com/api/offers/", headers=UA, timeout=30).json()
+                for j in d.get("offers") or []:
+                    lugar = ", ".join(v for v in (j.get("city"), j.get("country")) if v)
+                    out.append(oferta(empresa=nombre, puesto=j.get("title"), url=j.get("careers_url"),
+                                      fuente=f"Web de {nombre}", pais=j.get("country") or "", ubicacion=lugar,
+                                      remoto=bool(j.get("remote")), publicada=fecha_iso(j.get("published_at")),
+                                      descripcion=_txt(j.get("description") or "") + " " + _txt(j.get("requirements") or "")))
+            elif ats == "bamboohr":
+                d = requests.get(f"https://{slug}.bamboohr.com/careers/list", headers=UA_WEB, timeout=30).json()
+                for j in d.get("result") or []:
+                    loc = j.get("location") or {}
+                    lugar = ", ".join(v for v in (loc.get("city"), loc.get("state")) if v)
+                    out.append(oferta(empresa=nombre, puesto=j.get("jobOpeningName"),
+                                      url=f"https://{slug}.bamboohr.com/careers/{j.get('id')}",
+                                      fuente=f"Web de {nombre}", pais=lugar, ubicacion=lugar,
+                                      remoto=bool(j.get("isRemote"))))
             else:
                 log(f"Plataforma desconocida para {nombre}: {ats}")
                 continue
@@ -395,6 +438,170 @@ def buscar_estudios(cfg) -> list[dict]:
             log(f"{nombre} ({ats}) error: {ex}")
     log(f"Estudios vigilados: {len(out)} ofertas")
     return out
+
+
+# ---------------------------------------------------------------- más portales y APIs gratis
+def buscar_mas_portales(cfg) -> list[dict]:
+    activos = cfg.get("portales") or {}
+    out = []
+
+    if activos.get("skillshot", True):  # Skillshot.pl: el portal de empleo de videojuegos de Polonia
+        try:
+            x = _get("https://www.skillshot.pl/jobs/feed/all/")
+            for it in re.findall(r"<entry>(.*?)</entry>", x, re.S):
+                t = _txt((re.search(r"<title>(.*?)</title>", it, re.S) or [None, ""])[1])
+                link = (re.search(r'<link[^>]*href="([^"]+)"', it) or [None, ""])[1]
+                puesto, _, emp = t.rpartition(" dla ")
+                if not puesto:
+                    puesto, _, emp = t.rpartition(" at ")
+                desc = _txt(re.sub(r"&lt;", "<", re.sub(r"&gt;", ">", (re.search(r"<content[^>]*>(.*?)</content>", it, re.S) or [None, ""])[1])))
+                out.append(oferta(empresa=emp or None, puesto=puesto or t, url=link, fuente="Skillshot",
+                                  pais="Poland", ubicacion="Polonia", remoto="zdaln" in desc.lower() or "remote" in desc.lower(),
+                                  publicada=fecha_iso((re.search(r"<published>(.*?)</published>", it) or [None, ""])[1]),
+                                  descripcion=desc))
+        except Exception as e:
+            log(f"Skillshot error: {e}")
+
+    if activos.get("workplays", True):  # WorkPlays: portal polaco de gamedev
+        try:
+            x = _get("https://workplays.it/api/rss.xml")
+            for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+                it = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", it, flags=re.S)
+                def g(t, it=it):
+                    return _txt((re.search(rf"<{t}>(.*?)</{t}>", it, re.S) or [None, ""])[1])
+                lugar = ", ".join(v for v in (g("city"), g("country")) if v)
+                out.append(oferta(empresa=g("companyName"), puesto=g("title"), url=g("link"), fuente="WorkPlays",
+                                  pais=g("country") or "PL", ubicacion=lugar or "Polonia", remoto=g("remote") == "true",
+                                  publicada=_rss_fecha(g("pubDate")), descripcion=g("description")))
+        except Exception as e:
+            log(f"WorkPlays error: {e}")
+
+    if activos.get("ingamejob", True):  # InGameJob: muchas ofertas de Europa del Este y remoto
+        for pag in range(1, 7):
+            try:
+                x = _get("https://ingamejob.com/en/jobs", params={"page": pag})
+            except Exception as e:
+                log(f"InGameJob error pág {pag}: {e}")
+                break
+            for b in x.split('employer-job-listing-single')[1:]:
+                a = re.search(r'<h5>\s*<a href="([^"]+)">(.*?)</a>', b, re.S)
+                if not a:
+                    continue
+                emp = re.search(r'la-building-o"></i>(.*?)</strong>', b, re.S)
+                ubi = re.search(r'la-map-marker"></i>(.*?)</p>', b, re.S)
+                cuando = re.search(r'la-clock-o"></i>\s*Posted (.*?)</p>', b, re.S)
+                u = _txt(ubi.group(1)) if ubi else ""
+                out.append(oferta(empresa=_txt(emp.group(1)) if emp else None, puesto=_txt(a.group(2)), url=a.group(1),
+                                  fuente="InGameJob", pais=u, ubicacion=u, remoto="remote" in u.lower(),
+                                  publicada=_hace(_txt(cuando.group(1))) if cuando else None))
+            time.sleep(1)
+
+    if activos.get("80lv", True):  # 80 Level Jobs (API pública)
+        for pag in range(1, 9):
+            try:
+                d = requests.get("https://80.lv/api/jobs", params={"page": pag}, headers=UA_WEB, timeout=30).json()["jobs"]
+            except Exception as e:
+                log(f"80 Level error pág {pag}: {e}")
+                break
+            for j in d.get("items") or []:
+                lugar = ", ".join(v for v in (j.get("city"), j.get("country")) if v)
+                pub = None
+                try:
+                    pub = datetime.strptime(j.get("date") or "", "%b %d, %Y").date().isoformat()
+                except Exception:
+                    pass
+                out.append(oferta(empresa=(j.get("company") or {}).get("title"), puesto=(j.get("title") or "").strip(),
+                                  url=f"https://80.lv/jobs/{j.get('slug')}", fuente="80 Level", pais=j.get("country"),
+                                  ubicacion=lugar, remoto="remote" in f"{lugar} {j.get('job_type')}".lower(),
+                                  publicada=pub, descripcion=_txt(j.get("description") or "")))
+            if not d.get("items"):
+                break
+            time.sleep(1)
+
+    if activos.get("arbeitnow", True):  # Arbeitnow: Alemania y UE, API sin clave
+        for pag in range(1, 6):
+            try:
+                d = requests.get("https://www.arbeitnow.com/api/job-board-api", params={"page": pag}, headers=UA, timeout=30).json()
+            except Exception as e:
+                log(f"Arbeitnow error pág {pag}: {e}")
+                break
+            for j in d.get("data") or []:
+                out.append(oferta(empresa=j.get("company_name"), puesto=j.get("title"), url=j.get("url"),
+                                  fuente="Arbeitnow", pais=j.get("location"), ubicacion=j.get("location"),
+                                  remoto=bool(j.get("remote")), publicada=fecha_iso(j.get("created_at")),
+                                  descripcion=_txt(j.get("description") or "")))
+            time.sleep(1)
+
+    if activos.get("remoto_apis", True):  # APIs de empleo en remoto: Himalayas, Remotive, Jobicy y Remote OK
+        for termino in cfg["busquedas"]:
+            try:
+                d = requests.get("https://himalayas.app/jobs/api/search", params={"q": termino}, headers=UA, timeout=30).json()
+                for j in d.get("jobs") or []:
+                    lugar = ", ".join(j.get("locationRestrictions") or []) or "Remoto"
+                    out.append(oferta(empresa=j.get("companyName"), puesto=j.get("title"), url=j.get("applicationLink"),
+                                      fuente="Himalayas", pais=lugar, ubicacion=lugar, remoto=True,
+                                      publicada=fecha_iso(j.get("pubDate")), descripcion=_txt(j.get("description") or "")))
+            except Exception as e:
+                log(f"Himalayas error {termino}: {e}")
+            try:
+                d = requests.get("https://remotive.com/api/remote-jobs", params={"search": termino}, headers=UA, timeout=30).json()
+                for j in d.get("jobs") or []:
+                    lugar = j.get("candidate_required_location") or "Remoto"
+                    out.append(oferta(empresa=j.get("company_name"), puesto=j.get("title"), url=j.get("url"),
+                                      fuente="Remotive", pais=lugar, ubicacion=lugar, remoto=True,
+                                      publicada=fecha_iso(j.get("publication_date")), descripcion=_txt(j.get("description") or "")))
+            except Exception as e:
+                log(f"Remotive error {termino}: {e}")
+            time.sleep(1)
+        try:
+            d = requests.get("https://jobicy.com/api/v2/remote-jobs", params={"count": 50, "tag": "3d"}, headers=UA, timeout=30).json()
+            for j in d.get("jobs") or []:
+                lugar = j.get("jobGeo") or "Remoto"
+                out.append(oferta(empresa=j.get("companyName"), puesto=_txt(j.get("jobTitle")), url=j.get("url"),
+                                  fuente="Jobicy", pais=lugar, ubicacion=lugar, remoto=True,
+                                  publicada=fecha_iso(j.get("pubDate")), descripcion=_txt(j.get("jobDescription") or "")))
+        except Exception as e:
+            log(f"Jobicy error: {e}")
+        try:
+            d = requests.get("https://remoteok.com/api", headers=UA_WEB, timeout=30).json()
+            for j in d[1:]:
+                lugar = j.get("location") or "Remoto"
+                out.append(oferta(empresa=j.get("company"), puesto=j.get("position"), url=j.get("url"),
+                                  fuente="Remote OK", pais=lugar, ubicacion=lugar, remoto=True,
+                                  publicada=fecha_iso(j.get("date")), descripcion=_txt(j.get("description") or "")))
+        except Exception as e:
+            log(f"Remote OK error: {e}")
+
+    log(f"Más portales: {len(out)}")
+    return out
+
+
+# ---------------------------------------------------------------- avisos al móvil
+def avisar(nuevas: list[dict], cfg):
+    """Manda un aviso al móvil con ntfy (https://ntfy.sh) si hay ofertas nuevas buenas."""
+    topic = os.getenv("NTFY_TOPIC")
+    if not topic:
+        return
+    minimo = (cfg.get("avisos") or {}).get("encaje_minimo", 4)
+    buenas = [o for o in nuevas if o["encaje"] >= minimo]
+    if not buenas:
+        return
+    for o in buenas[:15]:
+        lugar = (o.get("ubicacion") or o.get("pais") or "") + (" (remoto)" if o.get("remoto") else "")
+        try:
+            requests.post(f"https://ntfy.sh/{topic}", timeout=20,
+                          data=f"{o['empresa'] or '?'} · {lugar}\n{o['fuente']}".encode("utf-8"),
+                          headers={"Title": f"{'★' * o['encaje']} {o['puesto']}".encode("utf-8"),
+                                   "Click": o["url"], "Tags": "video_game"})
+        except Exception as e:
+            log(f"ntfy error: {e}")
+    if len(buenas) > 15:
+        try:
+            requests.post(f"https://ntfy.sh/{topic}", timeout=20,
+                          data=f"Y {len(buenas) - 15} más en OFERTAS.md".encode("utf-8"),
+                          headers={"Title": "Más ofertas nuevas"})
+        except Exception:
+            pass
 
 
 # ---------------------------------------------------------------- filtros
@@ -465,7 +672,7 @@ def main():
     vistas_clave = {f"{norm_empresa(v['empresa'])}|{(v['puesto'] or '').lower().strip()}" for v in historico.values()}
     en_lista = {norm_empresa(e) for e in cfg.get("empresas_en_lista") or []}
 
-    brutas = buscar_jobspy(cfg) + buscar_adzuna(cfg) + buscar_jooble(cfg) + buscar_portales(cfg) + buscar_estudios(cfg)
+    brutas = buscar_jobspy(cfg) + buscar_adzuna(cfg) + buscar_jooble(cfg) + buscar_portales(cfg) + buscar_mas_portales(cfg) + buscar_estudios(cfg)
     log(f"Total bruto: {len(brutas)}")
 
     nuevas, descartes = [], {}
@@ -498,6 +705,7 @@ def main():
         {"fecha": HOY.isoformat(), "brutas": len(brutas), "nuevas": nuevas, "descartes": descartes},
         ensure_ascii=False, indent=1))
     escribir_md(historico, cfg)
+    avisar(nuevas, cfg)
     log(f"Nuevas: {len(nuevas)} | Descartes: {descartes}")
 
 
