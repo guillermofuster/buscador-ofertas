@@ -2282,5 +2282,39 @@
   "encaje": 3,
   "encontrada": "2026-12-13",
   "anios": null
+ },
+ "334a54de021d842f5909": {
+  "empresa": "TXT e-solutions SPA",
+  "puesto": "3D Artist Vmt",
+  "url": "https://www.adzuna.it/details/6003925845?utm_medium=api&utm_source=40fef500",
+  "fuente": "Adzuna",
+  "pais": "IT",
+  "ubicacion": "Cologno Monzese, Provincia di Milano",
+  "remoto": false,
+  "publicada": "2026-12-14",
+  "descripcion": "TXT Group is an international, IT end-to-end provider of consultancy, software solutions and services, supporting the digital transformation of customers’ products and core processes. With a proprietary software portfolio and deep expertise in vertical domains, TXT Group operates across different markets, with a growing footprint in Aerospace, Aviation, Defense, Industrial, Government and Fintech. The holding company, TXT e-Solutions, has been listed on the Italian Stock Exchange - STAR segment…",
+  "salario": null,
+  "en_lista": false,
+  "id": "334a54de021d842f5909",
+  "encaje": 3,
+  "encontrada": "2026-12-15",
+  "anios": null
+ },
+ "0286bc5716232792fa61": {
+  "empresa": "Sidechain Studios",
+  "puesto": "3D Artist",
+  "url": "https://www.workwithindies.com/careers/sidechain-studios-3d-artist",
+  "fuente": "Work With Indies",
+  "pais": "Remoto",
+  "ubicacion": "Anywhere",
+  "remoto": true,
+  "publicada": "2026-12-14",
+  "descripcion": "We&#39;re looking for a 3D Artist to contribute to a new indie friendslop style game about pickleball. Tags: [Art & Animation] [Contract]",
+  "salario": null,
+  "en_lista": false,
+  "id": "0286bc5716232792fa61",
+  "encaje": 3,
+  "encontrada": "2026-12-15",
+  "anios": null
  }
 }
