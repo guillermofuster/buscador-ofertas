@@ -33,6 +33,15 @@ jobspy:
     - {location: "European Union", country: "spain", remoto: true}
     # country = país de Indeed; "worldwide" ya no es válido en JobSpy
 
+# Buscadores genéricos. Adzuna y Jooble traen muchas ofertas caducadas o que no llevan a nada: desactivados.
+fuentes:
+  adzuna: false
+  jooble: false
+
+# Avisos al móvil con la app ntfy (hace falta el secreto NTFY_TOPIC en GitHub)
+avisos:
+  encaje_minimo: 4   # solo avisa de ofertas nuevas con 4 o 5 estrellas
+
 # Adzuna: códigos de país (https://developer.adzuna.com)
 adzuna:
   paises: ["pl", "es", "de", "nl", "fr", "it", "at", "be", "ch"]
@@ -46,18 +55,67 @@ portales:
   gamesindustry: true
   grackle: true
   workwithindies: true
+  skillshot: true      # Polonia
+  workplays: true      # Polonia
+  ingamejob: true      # Europa del Este y remoto
+  80lv: true           # 80 Level Jobs
+  arbeitnow: true      # Alemania y UE
+  remoto_apis: true    # Himalayas, Remotive, Jobicy y Remote OK
 
 # Estudios cuyas webs de empleo se leen directamente cada día.
-# plataforma: workable, smartrecruiters, greenhouse, lever, ashby o personio.
+# plataforma: workable, smartrecruiters, greenhouse, lever, ashby, personio, teamtailor, breezy, recruitee o bamboohr.
 # id: el identificador del estudio en esa plataforma (sale en la dirección de su página de empleo).
 estudios_vigilados:
-  # Simulación y serious games (vehículos, aviones y entornos realistas)
+  # Simulación y vehículos
   - {nombre: "Bohemia Interactive Simulations", plataforma: workable, id: "bohemia-interactive-simulations-inc"}
-  # Estudios de videojuegos
+  - {nombre: "iniBuilds", plataforma: bamboohr, id: "inibuilds"}
+  # Polonia
   - {nombre: "CD Projekt Red", plataforma: smartrecruiters, id: "CDPROJEKTRED"}
   - {nombre: "People Can Fly", plataforma: smartrecruiters, id: "PeopleCanFly"}
+  - {nombre: "11 bit studios", plataforma: recruitee, id: "11bitstudios"}
+  - {nombre: "CI Games", plataforma: teamtailor, id: "cigames"}
+  - {nombre: "Creepy Jar", plataforma: teamtailor, id: "creepyjar"}
+  - {nombre: "Beffio", plataforma: teamtailor, id: "beffio"}
+  - {nombre: "Larian Studios", plataforma: lever, id: "larian"}
+  # Outsourcing y codesarrollo
   - {nombre: "Sperasoft", plataforma: workable, id: "sperasoft"}
   - {nombre: "Side", plataforma: workable, id: "sideinc"}
+  - {nombre: "Keywords Studios", plataforma: smartrecruiters, id: "KeywordsStudios"}
+  # Suecia, Noruega y Finlandia
+  - {nombre: "Neon Giant", plataforma: teamtailor, id: "neongiant"}
+  - {nombre: "10 Chambers", plataforma: teamtailor, id: "10chambers"}
+  - {nombre: "Embark Studios", plataforma: teamtailor, id: "embarkstudios"}
+  - {nombre: "Fatshark", plataforma: teamtailor, id: "fatshark"}
+  - {nombre: "Coffee Stain", plataforma: teamtailor, id: "coffeestainstudios"}
+  - {nombre: "Liquid Swords", plataforma: teamtailor, id: "liquidswords"}
+  - {nombre: "Sharkmob", plataforma: teamtailor, id: "sharkmob"}
+  - {nombre: "Starbreeze", plataforma: teamtailor, id: "starbreeze"}
+  - {nombre: "Paradox Interactive", plataforma: teamtailor, id: "paradox-interactive"}
+  - {nombre: "Snowprint Studios", plataforma: teamtailor, id: "snowprintstudios"}
+  - {nombre: "Avalanche Studios", plataforma: lever, id: "avalanchestudios"}
+  - {nombre: "Funcom", plataforma: teamtailor, id: "funcom"}
+  - {nombre: "Remedy", plataforma: greenhouse, id: "remedy"}
+  - {nombre: "Housemarque", plataforma: greenhouse, id: "housemarque"}
+  - {nombre: "Supercell", plataforma: ashby, id: "supercell"}
+  # Alemania
+  - {nombre: "Crytek", plataforma: lever, id: "crytek"}
+  - {nombre: "Deck13", plataforma: personio, id: "deck13"}
+  - {nombre: "Aesir Interactive", plataforma: personio, id: "aesir"}
+  - {nombre: "Sandbox Interactive", plataforma: teamtailor, id: "sandboxinteractive"}
+  - {nombre: "Goodgame Studios", plataforma: teamtailor, id: "goodgamestudios"}
+  - {nombre: "Wooga", plataforma: greenhouse, id: "wooga"}
+  # Chequia, Croacia e Irlanda
+  - {nombre: "Warhorse Studios", plataforma: breezy, id: "warhorsestudios"}
+  - {nombre: "Hangar 13", plataforma: greenhouse, id: "hangar13"}
+  - {nombre: "Gamepires", plataforma: smartrecruiters, id: "Gamepires"}
+  - {nombre: "Void Interactive", plataforma: bamboohr, id: "void"}
+  # Francia, España y Turquía
+  - {nombre: "DON'T NOD", plataforma: smartrecruiters, id: "DONTNOD"}
+  - {nombre: "Sloclap", plataforma: teamtailor, id: "sloclap"}
+  - {nombre: "Focus Entertainment", plataforma: recruitee, id: "focusentertainment"}
+  - {nombre: "Gameloft", plataforma: smartrecruiters, id: "Gameloft"}
+  - {nombre: "Angry Mob Games", plataforma: smartrecruiters, id: "AngryMobGames"}
+  - {nombre: "Bigger Games", plataforma: ashby, id: "biggergames"}
 
 # Jooble: ubicaciones de texto libre
 jooble:
@@ -97,6 +155,8 @@ filtros:
     - "sr."
     - "sr "
     - "lead"
+    - "sublead"
+    - "technical 3d"
     - "principal"
     - "director"
     - "head of"
