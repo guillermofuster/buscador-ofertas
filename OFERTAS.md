@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-15 · 73 ofertas de los últimos 21 días.
+Actualizado: 2026-12-15 · 78 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -9,6 +9,7 @@ Actualizado: 2026-12-15 · 73 ofertas de los últimos 21 días.
 | ★★★★★ | [Junior 3D Artist](https://se.indeed.com/viewjob?jk=ab4eeeb0a985c1e0) | Neon Giant AB (en tu lista) | Uppsala, C, Sweden | 2026-11-26 | 2026-12-03 | Indeed |
 | ★★★★★ | [Prop Artist](https://dk.indeed.com/viewjob?jk=31e6e82cf09f558d) | PlayDead | København, D84, Denmark | 2026-12-07 | 2026-12-08 | Indeed |
 | ★★★★★ | [3D Environment & Prop Artist](https://www.linkedin.com/jobs/view/4501717838) | CrossTalent | Cyprus (remoto) | 2026-12-12 | 2026-12-13 | Linkedin |
+| ★★★★★ | [3D Environment & Prop Artist](https://jobicy.com/jobs/161082-3d-environment-prop-artist) | HyperHug | Cyprus (remoto) | 2026-12-11 | 2026-12-15 | Jobicy |
 | ★★★★ | [STAGE DE FIN D'ÉTUDE H/F : ENVIRONMENT ARTIST 3D FERROVIAIRE](https://www.adzuna.fr/details/5976856021?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★★ | [Environment Artist – Open Application / Artiste de l'environnement- candidature libre](https://gamejobs.co/Environment-Artist-Open-Application-Artiste-de-l-environnement-candidature-libre-at-Larian-Studios) | Larian Studios (en tu lista) | Les Mamelles, Seychelles | ? | 2026-11-25 | GameJobs.co |
 | ★★★★ | [Artista de Entornos (Environment Artist)](https://www.linkedin.com/jobs/view/4493442840) | El Ranchito (en tu lista) | Madrid, Community of Madrid, Spain | 2026-11-25 | 2026-11-26 | Linkedin |
@@ -32,6 +33,8 @@ Actualizado: 2026-12-15 · 73 ofertas de los últimos 21 días.
 | ★★★★ | [3D Generalist Amsterdam](https://www.adzuna.nl/details/5997486956?utm_medium=api&utm_source=40fef500) | Wenneker Group | Nederland | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★★ | [3D Environment Artist](https://gamejobs.co/3D-Environment-Artist-at-Streamline-Games-9421) | Streamline Games |  | ? | 2026-12-12 | GameJobs.co |
 | ★★★★ | [3D Generalist — Full CGI Pipeline (C4D/Redshift/AE) / Flexible Schedule](https://www.adzuna.nl/land/ad/6001798075?se=fFJ52j338RGSCe0hnxOY1A&utm_medium=api&utm_source=40fef500&v=67E395705176382291AB872EAF0D7873CEA55954) | Wenneker Group | Nederland | 2026-12-13 | 2026-12-13 | Adzuna |
+| ★★★★ | [3D Artist, Roblox](https://himalayas.app/companies/indigo-vc/jobs/3d-artist-roblox?utm_source=api) | Indigo VC | Remoto (remoto) | 2026-11-25 | 2026-12-15 | Himalayas |
+| ★★★★ | [3D Artist - Vehicles Team](https://inibuilds.bamboohr.com/careers/28) | iniBuilds (en tu lista) |  | ? | 2026-12-15 | Web de iniBuilds |
 | ★★★ | [STAGE DE FIN D'Étude H/F : LEVEL ARTIST FERROVIAIRE](https://www.adzuna.fr/details/5976856046?utm_medium=api&utm_source=40fef500) | CORYS | Drôme, Auvergne-Rhône-Alpes | 2026-11-24 | 2026-11-24 | Adzuna |
 | ★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4494157082) | LearnShift | Bucharest, Romania (remoto) | 2026-11-24 | 2026-11-25 | Linkedin |
 | ★★★ | [Renderista 3D Artist (Bs)](https://www.adzuna.it/details/5977367608?utm_medium=api&utm_source=40fef500) | azienda/studio: luca isonni | Padova, Provincia di Padova | 2026-11-24 | 2026-11-25 | Adzuna |
@@ -76,4 +79,6 @@ Actualizado: 2026-12-15 · 73 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://www.adzuna.it/details/6002758731?utm_medium=api&utm_source=40fef500) | TXT e-solutions SPA | Cologno Monzese, Provincia di Milano | 2026-12-13 | 2026-12-13 | Adzuna |
 | ★★★ | [3D Artist Vmt](https://www.adzuna.it/details/6003925845?utm_medium=api&utm_source=40fef500) | TXT e-solutions SPA | Cologno Monzese, Provincia di Milano | 2026-12-14 | 2026-12-15 | Adzuna |
 | ★★★ | [3D Artist](https://www.workwithindies.com/careers/sidechain-studios-3d-artist) | Sidechain Studios | Anywhere (remoto) | 2026-12-14 | 2026-12-15 | Work With Indies |
+| ★★★ | [3D Artist](https://ingamejob.com/en/job/3d-artist-176) | FLEXUS | Remote, Kyiv (remoto) | 2026-12-08 | 2026-12-15 | InGameJob |
+| ★★★ | [3D Artist - Scenery Team](https://inibuilds.bamboohr.com/careers/30) | iniBuilds (en tu lista) |  | ? | 2026-12-15 | Web de iniBuilds |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
