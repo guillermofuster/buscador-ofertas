@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-16 · 72 ofertas de los últimos 21 días.
+Actualizado: 2026-12-16 · 73 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -75,4 +75,5 @@ Actualizado: 2026-12-16 · 72 ofertas de los últimos 21 días.
 | ★★★ | [3D Game Artist - Freelance](https://www.linkedin.com/jobs/view/4500721105) | Game Companies | Hamburg, Hamburg, Germany | 2026-12-11 | 2026-12-16 | Linkedin |
 | ★★★ | [3D Art Generalist - Brookhaven](https://gamejobs.co/3D-Art-Generalist-Brookhaven-at-Voldex-5616) | Voldex | Remote (remoto) | 2026-12-16 | 2026-12-16 | GameJobs.co |
 | ★★★ | [3D Artist](https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api) | NEO GROUP | Belarus (remoto) | 2026-12-15 | 2026-12-16 | Himalayas |
+| ★★★ | [3D Artist / AI Game Artist / Visual Designer (Kyiv, Office/Hybrid)](https://ingamejob.com/en/job/junior-mobile-game-designer) | Megavast Ltd | Kyiv | 2026-12-10 | 2026-12-16 | InGameJob |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
