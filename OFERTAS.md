@@ -1,15 +1,14 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-17 · 63 ofertas de los últimos 21 días.
+Actualizado: 2026-12-18 · 62 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
 | ★★★★★ | [Junior Environment Artist](https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500) | Milestone (en tu lista) | Milano, Provincia di Milano | 2026-12-01 | 2026-12-02 | Adzuna |
-| ★★★★★ | [Junior 3D Artist](https://se.indeed.com/viewjob?jk=ab4eeeb0a985c1e0) | Neon Giant AB (en tu lista) | Uppsala, C, Sweden | 2026-11-26 | 2026-12-03 | Indeed |
 | ★★★★★ | [Prop Artist](https://dk.indeed.com/viewjob?jk=31e6e82cf09f558d) | PlayDead | København, D84, Denmark | 2026-12-07 | 2026-12-08 | Indeed |
 | ★★★★★ | [3D Environment & Prop Artist](https://www.linkedin.com/jobs/view/4501717838) | CrossTalent | Cyprus (remoto) | 2026-12-12 | 2026-12-13 | Linkedin |
 | ★★★★★ | [3D Environment & Prop Artist](https://jobicy.com/jobs/161082-3d-environment-prop-artist) | HyperHug | Cyprus (remoto) | 2026-12-11 | 2026-12-15 | Jobicy |
-| ★★★★ | [3D Environment Artist — Flexible Hours & Remote Day](https://www.adzuna.es/details/5979506615?utm_medium=api&utm_source=40fef500) | Digital Sun (en tu lista) | Valencia, Comunidad Valenciana | 2026-11-26 | 2026-11-26 | Adzuna |
+| ★★★★★ | [Junior Weapon Artist](https://gamejobs.co/Junior-Weapon-Artist-at-Ubisoft-3411) | Ubisoft (en tu lista) | Kyiv, Ukraine | 2026-12-18 | 2026-12-18 | GameJobs.co |
 | ★★★★ | [CDD 3D Environment Artist Projet Non Annoncé H/F](https://www.adzuna.fr/details/5980256385?utm_medium=api&utm_source=40fef500) | Asobo Studio (en tu lista) | Bordeaux, Gironde | 2026-11-27 | 2026-11-27 | Adzuna |
 | ★★★★ | [Artista de Entornos (Environment Artist)](https://www.adzuna.es/details/5981700984?utm_medium=api&utm_source=40fef500) | Pitch Black Creative | Madrid, Comunidad de Madrid | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.linkedin.com/jobs/view/4495445212) | Rheinmetall | Bremen, Bremen, Germany | 2026-12-02 | 2026-12-03 | Linkedin |
@@ -30,7 +29,6 @@ Actualizado: 2026-12-17 · 63 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist - Vehicles Team](https://inibuilds.bamboohr.com/careers/28) | iniBuilds (en tu lista) |  | ? | 2026-12-15 | Web de iniBuilds |
 | ★★★★ | [3D Artist](https://www.linkedin.com/jobs/view/4495469429) | Game Companies | Warsaw, Mazowieckie, Poland | 2026-12-02 | 2026-12-16 | Linkedin |
 | ★★★★ | [Level Artist / Artysta Lokacji](https://apply.workable.com/j/B307AB5B86) | Sperasoft (en tu lista) | Warsaw, Poland (remoto) | 2026-12-17 | 2026-12-17 | Web de Sperasoft |
-| ★★★ | [Stage - 6 mois - Level Artist (F/H/NB) [AAA Project] - Janvier 2027](https://gamejobs.co/Stage-6-mois-Level-Artist-F-H-NB-AAA-Project-Janvier-2027-at-Ubisoft) | Ubisoft (en tu lista) | Annecy, France | 2026-11-26 | 2026-11-26 | GameJobs.co |
 | ★★★ | [CDD 3D Artist Confirmé H/F](https://www.adzuna.fr/details/5980256416?utm_medium=api&utm_source=40fef500) | Ludogram | Lille, Nord | 2026-11-27 | 2026-11-27 | Adzuna |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5981985215?utm_medium=api&utm_source=40fef500) | DAY 4 NIGHT PRODUCTIONS SRL | Milano, Provincia di Milano | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
@@ -38,7 +36,6 @@ Actualizado: 2026-12-17 · 63 ofertas de los últimos 21 días.
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
 | ★★★ | [Praktikum 3D Art (m/w/d)](https://www.adzuna.de/details/5987940353?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-12-03 | 2026-12-03 | Adzuna |
-| ★★★ | [Level Artist Assistant - Stage 6 mois (F/M/NB)](https://www.linkedin.com/jobs/view/4477082011) | Ubisoft Bordeaux | Bordeaux, Nouvelle-Aquitaine, France | 2026-11-26 | 2026-12-04 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5988327513?utm_medium=api&utm_source=40fef500) | Redeev Srl | Milano, Provincia di Milano | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist - Visualizer - Grafico 3D - Rendering](https://www.adzuna.it/details/5988326671?utm_medium=api&utm_source=40fef500) | Smabits | Verona, Provincia di Verona | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist / 3D Generalist (f/m/d)](https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive) | Aesir Interactive (en tu lista) | Remote (remoto) | 2026-12-04 | 2026-12-04 | GameJobs.co |
@@ -66,4 +63,6 @@ Actualizado: 2026-12-17 · 63 ofertas de los últimos 21 días.
 | ★★★ | [3D Art Generalist - Brookhaven](https://gamejobs.co/3D-Art-Generalist-Brookhaven-at-Voldex-5616) | Voldex | Remote (remoto) | 2026-12-16 | 2026-12-16 | GameJobs.co |
 | ★★★ | [3D Artist](https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api) | NEO GROUP | Belarus (remoto) | 2026-12-15 | 2026-12-16 | Himalayas |
 | ★★★ | [3D Artist / AI Game Artist / Visual Designer (Kyiv, Office/Hybrid)](https://ingamejob.com/en/job/junior-mobile-game-designer) | Megavast Ltd | Kyiv | 2026-12-10 | 2026-12-16 | InGameJob |
+| ★★★ | [Game Artist Internship](https://www.linkedin.com/jobs/view/4499406325) | Ovinn | France | 2026-12-18 | 2026-12-18 | Linkedin |
+| ★★★ | [Level Artist](https://ingamejob.com/en/job/level-artist-33) | Next Genium | Remote (remoto) | 2026-12-18 | 2026-12-18 | InGameJob |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
