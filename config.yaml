@@ -233,6 +233,9 @@ filtros:
     - "character"
     - "lighting"
     - "rigger"
+    - "bim"
+    - "prototyp"
+    - "designer et modeleur"
     - "open application"
     - "candidature libre"
   # Si la descripción o la empresa contiene algo de esto, se descarta
