@@ -15,7 +15,7 @@ dias_max: 21
 
 # JobSpy (LinkedIn, Indeed, Glassdoor). country = país de Indeed/Glassdoor.
 jobspy:
-  sitios: ["linkedin", "indeed"]
+  sitios: ["linkedin", "indeed", "glassdoor"]
   resultados_por_busqueda: 25
   ubicaciones:
     - {location: "Poland", country: "poland"}
@@ -57,6 +57,18 @@ portales:
   workwithindies: true
   skillshot: true      # Polonia
   workplays: true      # Polonia
+  afjv: true           # Francia
+  games_career: true   # Alemania
+  dutch_games: true    # Países Bajos
+  belgian_games: true  # Bélgica
+  serbia_sga: true     # Serbia
+  suiza_sgda: true     # Suiza
+  gamejobs_work: true  # Game Artist Jobs (solo arte)
+  artstation: true     # ArtStation Jobs
+  notodoanimacion: true # España, 3D y videojuegos
+  ploger_alemania: true # Lista de Tim Plöger (Alemania)
+  rgda: true           # Rumanía
+  justjoin: true       # Polonia, categoría game
   ingamejob: true      # Europa del Este y remoto
   80lv: true           # 80 Level Jobs
   arbeitnow: true      # Alemania y UE
@@ -116,6 +128,40 @@ estudios_vigilados:
   - {nombre: "Gameloft", plataforma: smartrecruiters, id: "Gameloft"}
   - {nombre: "Angry Mob Games", plataforma: smartrecruiters, id: "AngryMobGames"}
   - {nombre: "Bigger Games", plataforma: ashby, id: "biggergames"}
+  # Añadidos en diciembre de 2026
+  - {nombre: "Ubisoft", plataforma: smartrecruiters, id: "Ubisoft2"}
+  - {nombre: "Tactical Adventures", plataforma: teamtailor, id: "tacticaladventures"}
+  - {nombre: "Ankama", plataforma: teamtailor, id: "ankama"}
+  - {nombre: "Kepler Interactive", plataforma: teamtailor, id: "keplerinteractive"}
+  - {nombre: "Raw Fury", plataforma: teamtailor, id: "rawfury"}
+  - {nombre: "Nanobit", plataforma: teamtailor, id: "nanobit"}
+  - {nombre: "Gameloft (Europa)", plataforma: teamtailor, id: "gameloft"}
+  - {nombre: "Voodoo", plataforma: ashby, id: "voodoo"}
+  - {nombre: "Rebellion", plataforma: workable, id: "rebellion"}
+  - {nombre: "Hutch", plataforma: workable, id: "hutch"}
+  - {nombre: "Huuuge Games", plataforma: recruitee, id: "huuuge"}
+  # Añadidos tras el informe de portales (diciembre de 2026)
+  - {nombre: "Asobo Studio", plataforma: lever, id: "asobostudio"}
+  - {nombre: "Quantic Dream", plataforma: lever, id: "quanticdream"}
+  - {nombre: "Socialpoint", plataforma: greenhouse, id: "spcareers"}
+  - {nombre: "Scopely", plataforma: greenhouse, id: "scopely"}
+  - {nombre: "Tripledot Studios", plataforma: greenhouse, id: "tripledotstudios"}
+  - {nombre: "Outfit7", plataforma: greenhouse, id: "outfit7"}
+  - {nombre: "PlayStation Studios (Europa)", plataforma: greenhouse, id: "sonyinteractiveentertainmentglobal"}
+  - {nombre: "Guerrilla", plataforma: greenhouse, id: "guerrilla-games"}
+  - {nombre: "Anchor Point Studios", plataforma: greenhouse, id: "anchorpoint"}
+  - {nombre: "Keen Software House", plataforma: greenhouse, id: "kswh"}
+  - {nombre: "Hyperhug", plataforma: ashby, id: "hyperhug"}
+  - {nombre: "Bespoke Pixel", plataforma: teamtailor, id: "bespokepixel"}
+  - {nombre: "Bulkhead", plataforma: teamtailor, id: "bulkheadinteractive"}
+  - {nombre: "HypeHype", plataforma: teamtailor, id: "hypehype"}
+  - {nombre: "IO Interactive", plataforma: teamtailor, id: "ioi"}
+  - {nombre: "Fool's Theory", plataforma: teamtailor, id: "careers.foolstheory.com"}
+  - {nombre: "Lighthouse Games", plataforma: workable, id: "lighthousegames"}
+  - {nombre: "Axes in Motion", plataforma: workable, id: "axesinmotion"}
+  - {nombre: "Liquid Development (Keywords)", plataforma: workable, id: "liquid-development"}
+  - {nombre: "Hardsuit Labs (Keywords)", plataforma: workable, id: "hardsuit-labs-1"}
+  - {nombre: "Room 8 Studio", plataforma: wp_talent, id: "room8studio.com"}
 
 # Jooble: ubicaciones de texto libre
 jooble:
@@ -133,6 +179,10 @@ filtros:
     - "hard-surface"
     - "vehicle artist"
     - "weapon artist"
+    - "weapons artist"
+    - "3d environment"
+    - "3d weapon"
+    - "3d props"
     - "3d generalist"
     - "3d modeler"
     - "3d modeller"
@@ -149,6 +199,12 @@ filtros:
     - "artysta 3d"
     - "grafik 3d"
     - "artista 3d"
+    - "artiste 3d"
+    - "graphiste 3d"
+    - "modeleur"
+    - "modeleuse"
+    - "environment art"
+    - "props art"
   # Si el título contiene algo de esto, se descarta
   titulo_excluye:
     - "senior"
@@ -176,6 +232,8 @@ filtros:
     - "character"
     - "lighting"
     - "rigger"
+    - "open application"
+    - "candidature libre"
   # Si la descripción o la empresa contiene algo de esto, se descarta
   sector_excluye:
     - "casino"
@@ -194,6 +252,10 @@ filtros:
     - "rev-share"
     - "revenue share"
     - "unpaid"
+    - "hacksaw"
+    - "aristocrat"
+    - "skydance"
+    - "neowiz"
   # Si la ubicación contiene algo de esto, se descarta (no puede trabajar ahí sin visado)
   lugares_excluye:
     - "united states"
@@ -225,10 +287,25 @@ filtros:
     - "argentina"
     - "colombia"
     - "chile"
+  # Ofertas "remotas" que en realidad solo admiten gente de otro país
+  restringido_excluye:
+    - "only in ukraine"
+    - "based in ukraine"
+    - "located in ukraine"
+    - "residents of ukraine"
+    - "only for candidates from ukraine"
+    - "based in poland only"
+    - "only in poland"
+    - "residents of poland"
+    - "must be based in the us"
+    - "us-based only"
+    - "living in the us"
   # Descarta si pide este número de años o más
   anios_max: 4
   # Si la descripción pide alguno de estos idiomas, baja el encaje
-  idiomas_penalizan: ["polish", "polski", "german", "deutsch", "french", "français"]
+  idiomas_penalizan: ["polish", "polski", "german", "deutsch", "french", "français", "russian", "русский"]
+  # Si la oferta pide alguno de estos idiomas como requisito (nivel B2, C1, nativo, fluido...), se descarta
+  idiomas_excluyen: ["russian", "русский"]
 
 # Estudios que ya tienes en tu lista de seguimiento.
 # Sus ofertas se marcan como "en tu lista"; pon true para ocultarlas del todo.
