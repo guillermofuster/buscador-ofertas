@@ -15,7 +15,8 @@ dias_max: 21
 
 # JobSpy (LinkedIn, Indeed, Glassdoor). country = país de Indeed/Glassdoor.
 jobspy:
-  sitios: ["linkedin", "indeed", "glassdoor"]
+  sitios: ["linkedin", "indeed"]
+  minutos_max: 15   # tiempo máximo para LinkedIn e Indeed; luego sigue con el resto
   resultados_por_busqueda: 25
   ubicaciones:
     - {location: "Poland", country: "poland"}
