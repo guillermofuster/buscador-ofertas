@@ -77,8 +77,12 @@ def buscar_jobspy(cfg) -> list[dict]:
     c = cfg["jobspy"]
     horas = cfg["dias_max"] * 24
     out = []
+    limite = time.time() + 60 * c.get("minutos_max", 15)  # que JobSpy nunca se coma todo el tiempo del workflow
     for ub in c["ubicaciones"]:
         for termino in cfg["busquedas"]:
+            if time.time() > limite:
+                log("JobSpy: tiempo máximo alcanzado, sigo con el resto de fuentes")
+                return out
             try:
                 # Indeed no admite hours_old junto con is_remote: en las búsquedas en remoto
                 # no se pasa hours_old y la antigüedad se filtra después en evaluar().
