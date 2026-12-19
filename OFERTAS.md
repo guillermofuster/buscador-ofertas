@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-19 · 120 ofertas de los últimos 21 días.
+Actualizado: 2026-12-19 · 121 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -117,6 +117,7 @@ Actualizado: 2026-12-19 · 120 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist (PC Games)](https://gamejobs.work/jobs/3d-artist-pc-games-257bc6d4) | Crafting games across all platforms including PC, mobile, and VR. | Remote (remoto) | 2026-12-04 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-64ca59fb) | Portuguese Game Studio | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [Level Artist](https://apply.workable.com/sideinc/j/9F51B404A6/) | Side Romania | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
+| ★★★ | [BIM Modeleur / Modeleuse (H/F)](https://www.linkedin.com/jobs/view/4503708416) | WTS Energy Europe | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-17 | 2026-12-19 | Linkedin |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-82cb4977) | create the next "Dota", "PUBG", and "Clash of Clans" | Remote (remoto) | 2026-12-16 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-6a761e03) | Small Game Dev Studio | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
