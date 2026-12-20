@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-19 · 121 ofertas de los últimos 21 días.
+Actualizado: 2026-12-20 · 119 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,6 @@ Actualizado: 2026-12-19 · 121 ofertas de los últimos 21 días.
 | ★★★★★ | [Generalist Environment Artist](https://gamejobs.work/jobs/generalist-environment-artist-4bd16f58) | Wolcen Studio - |  | 2026-12-08 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Environment Art Intern, Concept Art Intern, 3D Art Intern, Character Art Intern](https://gamejobs.work/jobs/environment-art-intern-concept-art-intern-3d-art-intern-character-art-intern-d0763777) | Building Playable Worlds | Remote (remoto) | 2026-12-04 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [3D Environment Artist](https://www.artstation.com/jobs/23Kl) | Playdead | Copenhagen, Capital Region, Denmark | 2026-12-07 | 2026-12-19 | ArtStation |
-| ★★★★ | [Artista de Entornos (Environment Artist)](https://www.adzuna.es/details/5981700984?utm_medium=api&utm_source=40fef500) | Pitch Black Creative | Madrid, Comunidad de Madrid | 2026-11-28 | 2026-11-29 | Adzuna |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.linkedin.com/jobs/view/4495445212) | Rheinmetall | Bremen, Bremen, Germany | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★★ | [Unreal Engine – Environment Artist (m/w/d)](https://de.indeed.com/viewjob?jk=6b9819f6c4ad7cbf) | Rheinmetall | Bremen, HB, Germany | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/details/5986779165?utm_medium=api&utm_source=40fef500) | Rheinmetall Electronics GmbH | Bremen, Deutschland | 2026-12-02 | 2026-12-03 | Adzuna |
@@ -51,8 +50,8 @@ Actualizado: 2026-12-19 · 121 ofertas de los últimos 21 días.
 | ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-7ba9e87d) | Portuguese Game Studio | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-c22daf1c) | Future Gaming Projects | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Generalist Environment Artist](https://wolcenstudio.bamboohr.com/careers/73) | Wolcen Studio East | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
-| ★★★ | [3D Artist](https://www.adzuna.it/details/5981985215?utm_medium=api&utm_source=40fef500) | DAY 4 NIGHT PRODUCTIONS SRL | Milano, Provincia di Milano | 2026-11-28 | 2026-11-29 | Adzuna |
-| ★★★ | [Selezione 3D Artist (Ba)](https://www.adzuna.it/details/5981981957?utm_medium=api&utm_source=40fef500) | Arbore and Partners | Bari, Provincia di Bari | 2026-11-28 | 2026-11-29 | Adzuna |
+| ★★★★ | [3D Artist (weapon skins)](https://www.linkedin.com/jobs/view/4500860577) | CrossTalent | Cyprus (remoto) | 2026-12-10 | 2026-12-20 | Linkedin |
+| ★★★★ | [Undergraduate 3D Artist](https://gamejobs.work/jobs/undergraduate-3d-artist-0bc95016) | Purdue University - |  | 2026-12-19 | 2026-12-20 | Game Artist Jobs |
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
@@ -88,7 +87,6 @@ Actualizado: 2026-12-19 · 121 ofertas de los últimos 21 días.
 | ★★★ | [Level Artist](https://ingamejob.com/en/job/level-artist-33) | Next Genium | Remote (remoto) | 2026-12-18 | 2026-12-18 | InGameJob |
 | ★★★ | [BIM Modeleur H/F](https://www.linkedin.com/jobs/view/4499728103) | Vulcain Engineering Group | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur BIM F/H](https://www.linkedin.com/jobs/view/4495489445) | Groupe GOYER | Tours, Centre-Val de Loire, France | 2026-12-03 | 2026-12-19 | Linkedin |
-| ★★★ | [CDD - Designer et modeleur 3D - H/F](https://www.linkedin.com/jobs/view/4470156143) | NAVAL GROUP | Lorient, Brittany, France | 2026-11-28 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur prototypiste](https://www.linkedin.com/jobs/view/4500677386) | ARRK LCO | Alby-sur-Chéran, Auvergne-Rhône-Alpes, France | 2026-12-10 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur BIM H/F](https://www.linkedin.com/jobs/view/4485806481) | Extia Ingénierie | Île-de-France, France | 2026-12-15 | 2026-12-19 | Linkedin |
 | ★★★ | [BIM Modeleur - Phasage 4D F/H](https://www.linkedin.com/jobs/view/4501931991) | B-Hive Engineering | St.-Denis, Île-de-France, France | 2026-12-14 | 2026-12-19 | Linkedin |

@@ -3623,5 +3623,40 @@
   "encaje": 3,
   "encontrada": "2026-12-19",
   "anios": null
+ },
+ "4f112f309c4810ba2d6d": {
+  "empresa": "CrossTalent",
+  "puesto": "3D Artist (weapon skins)",
+  "url": "https://www.linkedin.com/jobs/view/4500860577",
+  "fuente": "Linkedin",
+  "pais": "European Union",
+  "ubicacion": "Cyprus",
+  "remoto": true,
+  "publicada": "2026-12-10",
+  "descripcion": "",
+  "salario": null,
+  "candidatura_url": null,
+  "en_lista": false,
+  "id": "4f112f309c4810ba2d6d",
+  "encaje": 4,
+  "encontrada": "2026-12-20",
+  "anios": null
+ },
+ "90590619640c70459ee8": {
+  "empresa": "Purdue University -",
+  "puesto": "Undergraduate 3D Artist",
+  "url": "https://gamejobs.work/jobs/undergraduate-3d-artist-0bc95016",
+  "fuente": "Game Artist Jobs",
+  "pais": "",
+  "ubicacion": "",
+  "remoto": false,
+  "publicada": "2026-12-19",
+  "descripcion": "Job Summary The Purdue IT Envision Center is seeking a new undergraduate 3D artist. This student will be working on building 3D and 2D art assets to be used in animations, virtual/augmented reality simulations and interactive learning environments. This will involve 3D modeling, UV unwrapping, texturing, lighting, rigging, animating, 2D texture editing and painting for environments, props and characters. The student may also be involved in staging the art assets in Unity/Unreal/Web and will work closely with simulation programmers and other artists. This position will create opportunities to grow the student’s portfolio and provide experience in project development pipeline, client interactions, time and team management. The selected candidate will need to be available to work onsite at Purdue’s West Lafayette campus through the summer of 2027. To learn more about what we do at the Envision Center, please visit our website: envision.center Required Qualifications: Experience with 3D modeling, texturing, lighting and animating for real-time simulations Experience in Blender or Maya Experience in Adobe Creative Suite (Photoshop, Substance Painter) or equivalent texturing tools Ability to work onsite on Purdue’s West Lafayette campus through the summer of 2027 Preferred Qualifications: Familiarity with ZBrush and/or Houdini Knowledge of game engine integration (Unity, Unreal, Godot) ]]>",
+  "salario": null,
+  "en_lista": false,
+  "id": "90590619640c70459ee8",
+  "encaje": 4,
+  "encontrada": "2026-12-20",
+  "anios": null
  }
 }
