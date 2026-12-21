@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-20 · 119 ofertas de los últimos 21 días.
+Actualizado: 2026-12-21 · 125 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -52,6 +52,9 @@ Actualizado: 2026-12-20 · 119 ofertas de los últimos 21 días.
 | ★★★★ | [Generalist Environment Artist](https://wolcenstudio.bamboohr.com/careers/73) | Wolcen Studio East | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
 | ★★★★ | [3D Artist (weapon skins)](https://www.linkedin.com/jobs/view/4500860577) | CrossTalent | Cyprus (remoto) | 2026-12-10 | 2026-12-20 | Linkedin |
 | ★★★★ | [Undergraduate 3D Artist](https://gamejobs.work/jobs/undergraduate-3d-artist-0bc95016) | Purdue University - |  | 2026-12-19 | 2026-12-20 | Game Artist Jobs |
+| ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-virtual-reality-4a9509d0) | Virtual Reality | - Keyport, WA, US | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
+| ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-743c3d82) | A Melbourne-based independent game studio. | Remote (remoto) | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
+| ★★★★ | [realistic 3d environment middle](https://room8studio.com/talent/realistic-3d-environment-middle/) | Room 8 Romania | Romania | ? | 2026-12-21 | RGDA (Rumanía) |
 | ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
@@ -116,6 +119,9 @@ Actualizado: 2026-12-20 · 119 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-64ca59fb) | Portuguese Game Studio | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [Level Artist](https://apply.workable.com/sideinc/j/9F51B404A6/) | Side Romania | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
 | ★★★ | [BIM Modeleur / Modeleuse (H/F)](https://www.linkedin.com/jobs/view/4503708416) | WTS Energy Europe | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-17 | 2026-12-19 | Linkedin |
+| ★★★ | [Game Artist](https://gamejobs.co/Game-Artist-at-Funday-Games) | Funday Games | Aarhus Kommune, Denmark | 2026-12-21 | 2026-12-21 | GameJobs.co |
+| ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-749f5149) | Stretched Studio - Montpellier - France, Montpellier | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
+| ★★★ | [3D Artist H/F/NB](https://gamejobs.work/jobs/3d-artist-h-f-nb-87f95f60) | Ludogram - Lille - France, Lille | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-82cb4977) | create the next "Dota", "PUBG", and "Clash of Clans" | Remote (remoto) | 2026-12-16 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-6a761e03) | Small Game Dev Studio | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
