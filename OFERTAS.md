@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-21 · 125 ofertas de los últimos 21 días.
+Actualizado: 2026-12-22 · 124 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -47,8 +47,6 @@ Actualizado: 2026-12-21 · 125 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-71cd392b) | Game Art Partner for Real-Time Worlds and Interactive Experiences | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Illustration Art Intern](https://gamejobs.work/jobs/illustration-art-intern-7b73bfba) | AAA Internship | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-9be43be3) | Bristol-based independent studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
-| ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-7ba9e87d) | Portuguese Game Studio | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
-| ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-c22daf1c) | Future Gaming Projects | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Generalist Environment Artist](https://wolcenstudio.bamboohr.com/careers/73) | Wolcen Studio East | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
 | ★★★★ | [3D Artist (weapon skins)](https://www.linkedin.com/jobs/view/4500860577) | CrossTalent | Cyprus (remoto) | 2026-12-10 | 2026-12-20 | Linkedin |
 | ★★★★ | [Undergraduate 3D Artist](https://gamejobs.work/jobs/undergraduate-3d-artist-0bc95016) | Purdue University - |  | 2026-12-19 | 2026-12-20 | Game Artist Jobs |
@@ -116,12 +114,13 @@ Actualizado: 2026-12-21 · 125 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-93f5bee8) | Loom Games | Istanbul, İstanbul, Turkey | 2026-12-08 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-c6b3b379) | 4A Games (en tu lista) | Remote (remoto) | 2026-12-04 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [3D Artist (PC Games)](https://gamejobs.work/jobs/3d-artist-pc-games-257bc6d4) | Crafting games across all platforms including PC, mobile, and VR. | Remote (remoto) | 2026-12-04 | 2026-12-19 | Game Artist Jobs |
-| ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-64ca59fb) | Portuguese Game Studio | Remote (remoto) | 2026-11-30 | 2026-12-19 | Game Artist Jobs |
 | ★★★ | [Level Artist](https://apply.workable.com/sideinc/j/9F51B404A6/) | Side Romania | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
 | ★★★ | [BIM Modeleur / Modeleuse (H/F)](https://www.linkedin.com/jobs/view/4503708416) | WTS Energy Europe | Nice, Provence-Alpes-Côte d'Azur, France | 2026-12-17 | 2026-12-19 | Linkedin |
 | ★★★ | [Game Artist](https://gamejobs.co/Game-Artist-at-Funday-Games) | Funday Games | Aarhus Kommune, Denmark | 2026-12-21 | 2026-12-21 | GameJobs.co |
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-749f5149) | Stretched Studio - Montpellier - France, Montpellier | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★ | [3D Artist H/F/NB](https://gamejobs.work/jobs/3d-artist-h-f-nb-87f95f60) | Ludogram - Lille - France, Lille | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
+| ★★★ | [Modeleur 3D](https://www.linkedin.com/jobs/view/4497216540) | Astrola studio | Nantes, Pays de la Loire, France | 2026-12-21 | 2026-12-22 | Linkedin |
+| ★★★ | [CS27 - Modeleur Numérique Créatif (H/F)](https://www.linkedin.com/jobs/view/4463522529) | Renault Group | Guyancourt, Île-de-France, France | 2026-12-10 | 2026-12-22 | Linkedin |
 | ★★ | [3D Artist](https://pl.indeed.com/viewjob?jk=6f121501f93312d3) | Tripledot Studios | Warszawa, MZ, Poland | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-82cb4977) | create the next "Dota", "PUBG", and "Clash of Clans" | Remote (remoto) | 2026-12-16 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-6a761e03) | Small Game Dev Studio | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
