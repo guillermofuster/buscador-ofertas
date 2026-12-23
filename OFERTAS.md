@@ -1,10 +1,9 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-22 · 124 ofertas de los últimos 21 días.
+Actualizado: 2026-12-23 · 120 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
-| ★★★★★ | [Junior Environment Artist](https://www.adzuna.it/details/5984951925?utm_medium=api&utm_source=40fef500) | Milestone (en tu lista) | Milano, Provincia di Milano | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★★★ | [Prop Artist](https://dk.indeed.com/viewjob?jk=31e6e82cf09f558d) | PlayDead | København, D84, Denmark | 2026-12-07 | 2026-12-08 | Indeed |
 | ★★★★★ | [3D Environment & Prop Artist](https://www.linkedin.com/jobs/view/4501717838) | CrossTalent | Cyprus (remoto) | 2026-12-12 | 2026-12-13 | Linkedin |
 | ★★★★★ | [3D Environment & Prop Artist](https://jobicy.com/jobs/161082-3d-environment-prop-artist) | HyperHug | Cyprus (remoto) | 2026-12-11 | 2026-12-15 | Jobicy |
@@ -23,7 +22,6 @@ Actualizado: 2026-12-22 · 124 ofertas de los últimos 21 días.
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.linkedin.com/jobs/view/4495445212) | Rheinmetall | Bremen, Bremen, Germany | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★★ | [Unreal Engine – Environment Artist (m/w/d)](https://de.indeed.com/viewjob?jk=6b9819f6c4ad7cbf) | Rheinmetall | Bremen, HB, Germany | 2026-12-02 | 2026-12-03 | Indeed |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/details/5986779165?utm_medium=api&utm_source=40fef500) | Rheinmetall Electronics GmbH | Bremen, Deutschland | 2026-12-02 | 2026-12-03 | Adzuna |
-| ★★★★ | [3D Environment Artist - Talent Pool (MEA)](https://www.linkedin.com/jobs/view/4495341600) | Side | Bucharest, Bucharest, Romania | 2026-12-01 | 2026-12-03 | Linkedin |
 | ★★★★ | [Game Artist](https://www.linkedin.com/jobs/view/4497396272) | Aristocrat | Cracow, Małopolskie, Poland | 2026-12-04 | 2026-12-04 | Linkedin |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5989937515?se=oujWWsPw8RGeBt23hAuzJg&utm_medium=api&utm_source=40fef500&v=56B968AA362C1E9A6B1F233E602C301B0288B9DF) | The BIG Jobsite | Deutschland | 2026-12-04 | 2026-12-05 | Adzuna |
 | ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5991458142?se=0EJdr4zx8RGd66TepZIIPg&utm_medium=api&utm_source=40fef500&v=B7EEA709FDD1D8A81062553B945CA6EB17E4C985) | Maschinen- und Anlagenbau Karriere | Deutschland | 2026-12-05 | 2026-12-06 | Adzuna |
@@ -53,7 +51,6 @@ Actualizado: 2026-12-22 · 124 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-virtual-reality-4a9509d0) | Virtual Reality | - Keyport, WA, US | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-743c3d82) | A Melbourne-based independent game studio. | Remote (remoto) | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★★ | [realistic 3d environment middle](https://room8studio.com/talent/realistic-3d-environment-middle/) | Room 8 Romania | Romania | ? | 2026-12-21 | RGDA (Rumanía) |
-| ★★★ | [3D Generalist](https://www.adzuna.it/details/5984955591?utm_medium=api&utm_source=40fef500) | Eurosystem S.p.A. | Bologna, Provincia di Bologna | 2026-12-01 | 2026-12-02 | Adzuna |
 | ★★★ | [Stage-/afstudeeropdracht - HBO -Thales Naval Game  - Game Artist](https://www.linkedin.com/jobs/view/4489631089) | Thales | Hengelo, Overijssel, Netherlands | 2026-12-02 | 2026-12-03 | Linkedin |
 | ★★★ | [3D Artist](https://www.adzuna.fr/details/5985828519?utm_medium=api&utm_source=40fef500) | Stretched Studio | Hérault, Occitanie | 2026-12-02 | 2026-12-03 | Adzuna |
 | ★★★ | [Praktikum 3D Art (m/w/d)](https://www.adzuna.de/details/5987940353?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-12-03 | 2026-12-03 | Adzuna |
@@ -95,7 +92,6 @@ Actualizado: 2026-12-22 · 124 ofertas de los últimos 21 días.
 | ★★★ | [Modeleur / Coordinateur BIM H/F](https://www.linkedin.com/jobs/view/4502141460) | eXalt | Paris, Île-de-France, France | 2026-12-08 | 2026-12-19 | Linkedin |
 | ★★★ | [Stage 3D Artist H/F/NB](https://emploi.afjv.com/emploi-jeux-video/SINF1825-29192) |  | France | 2026-12-19 | 2026-12-19 | AFJV |
 | ★★★ | [3D Artist Confirmé H/F/NB](https://emploi.afjv.com/emploi-jeux-video/EINF1825-29203) |  | France | 2026-12-19 | 2026-12-19 | AFJV |
-| ★★★ | [Stage 3D Artist](https://emploi.afjv.com/emploi-jeux-video/SINF2271-29231) |  | France | 2026-12-01 | 2026-12-19 | AFJV |
 | ★★★ | [3D Artist Internship](https://www.dutchgamesindustry.nl/job/job_2d5fd20f8069d44f140d3b12895db838) | Little Chicken Game Company | Amsterdam | ? | 2026-12-19 | Dutch Games Industry |
 | ★★★ | [Stage Game Artist (start februari 2027)](https://www.dutchgamesindustry.nl/job/job_ca58a1539e055f30028724ddda36244b) | Stichting Gamelab Oost | Enschede | ? | 2026-12-19 | Dutch Games Industry |
 | ★★★ | [Stageplek voor 3D Artist (MBO Media Vormgeving)](https://www.dutchgamesindustry.nl/job/job_273a52c4a88543f5611eee3e3787e27d) | Mediaheads | Heerenveen | ? | 2026-12-19 | Dutch Games Industry |
