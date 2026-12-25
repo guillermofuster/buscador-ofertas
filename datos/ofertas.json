@@ -3814,5 +3814,23 @@
   "encaje": 4,
   "encontrada": "2026-12-24",
   "anios": null
+ },
+ "069316f7af7c73ef4f3e": {
+  "empresa": "Plyform Studio",
+  "puesto": "3D Modeler",
+  "url": "https://www.linkedin.com/jobs/view/4505253241",
+  "fuente": "Linkedin",
+  "pais": "Germany",
+  "ubicacion": "Wiesbaden, Hesse, Germany",
+  "remoto": false,
+  "publicada": "2026-12-25",
+  "descripcion": "",
+  "salario": null,
+  "candidatura_url": null,
+  "en_lista": false,
+  "id": "069316f7af7c73ef4f3e",
+  "encaje": 3,
+  "encontrada": "2026-12-25",
+  "anios": null
  }
 }

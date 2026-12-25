@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-24 · 113 ofertas de los últimos 21 días.
+Actualizado: 2026-12-25 · 110 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -48,9 +48,6 @@ Actualizado: 2026-12-24 · 113 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-743c3d82) | A Melbourne-based independent game studio. | Remote (remoto) | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★★ | [realistic 3d environment middle](https://room8studio.com/talent/realistic-3d-environment-middle/) | Room 8 Romania | Romania | ? | 2026-12-21 | RGDA (Rumanía) |
 | ★★★★ | [Junior 3D Artist — Games](https://www.linkedin.com/jobs/view/4505178648) | Dark Cloud Games | Lisbon Metropolitan Area | 2026-12-22 | 2026-12-24 | Linkedin |
-| ★★★ | [Praktikum 3D Art (m/w/d)](https://www.adzuna.de/details/5987940353?utm_medium=api&utm_source=40fef500) | Workwise GmbH | Hamburg, Deutschland | 2026-12-03 | 2026-12-03 | Adzuna |
-| ★★★ | [3D Artist](https://www.adzuna.it/details/5988327513?utm_medium=api&utm_source=40fef500) | Redeev Srl | Milano, Provincia di Milano | 2026-12-03 | 2026-12-04 | Adzuna |
-| ★★★ | [3D Artist - Visualizer - Grafico 3D - Rendering](https://www.adzuna.it/details/5988326671?utm_medium=api&utm_source=40fef500) | Smabits | Verona, Provincia di Verona | 2026-12-03 | 2026-12-04 | Adzuna |
 | ★★★ | [3D Artist / 3D Generalist (f/m/d)](https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive) | Aesir Interactive (en tu lista) | Remote (remoto) | 2026-12-04 | 2026-12-04 | GameJobs.co |
 | ★★★ | [3D Artist](https://www.adzuna.it/details/5991373868?utm_medium=api&utm_source=40fef500) | Solarparking Srl | Cadorago, Provincia di Como | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★★ | [3D Artist (m/w/d)](https://de.indeed.com/viewjob?jk=2ada45c7c9157ed8) | MAGNOLIA HOME | Bremen, HB, Germany | 2026-12-07 | 2026-12-08 | Indeed |
@@ -78,7 +75,6 @@ Actualizado: 2026-12-24 · 113 ofertas de los últimos 21 días.
 | ★★★ | [Game Artist Internship](https://www.linkedin.com/jobs/view/4499406325) | Ovinn | France | 2026-12-18 | 2026-12-18 | Linkedin |
 | ★★★ | [Level Artist](https://ingamejob.com/en/job/level-artist-33) | Next Genium | Remote (remoto) | 2026-12-18 | 2026-12-18 | InGameJob |
 | ★★★ | [BIM Modeleur H/F](https://www.linkedin.com/jobs/view/4499728103) | Vulcain Engineering Group | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | 2026-12-19 | Linkedin |
-| ★★★ | [Modeleur BIM F/H](https://www.linkedin.com/jobs/view/4495489445) | Groupe GOYER | Tours, Centre-Val de Loire, France | 2026-12-03 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur prototypiste](https://www.linkedin.com/jobs/view/4500677386) | ARRK LCO | Alby-sur-Chéran, Auvergne-Rhône-Alpes, France | 2026-12-10 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur BIM H/F](https://www.linkedin.com/jobs/view/4485806481) | Extia Ingénierie | Île-de-France, France | 2026-12-15 | 2026-12-19 | Linkedin |
 | ★★★ | [BIM Modeleur - Phasage 4D F/H](https://www.linkedin.com/jobs/view/4501931991) | B-Hive Engineering | St.-Denis, Île-de-France, France | 2026-12-14 | 2026-12-19 | Linkedin |
@@ -111,6 +107,7 @@ Actualizado: 2026-12-24 · 113 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist H/F/NB](https://gamejobs.work/jobs/3d-artist-h-f-nb-87f95f60) | Ludogram - Lille - France, Lille | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★ | [Modeleur 3D](https://www.linkedin.com/jobs/view/4497216540) | Astrola studio | Nantes, Pays de la Loire, France | 2026-12-21 | 2026-12-22 | Linkedin |
 | ★★★ | [CS27 - Modeleur Numérique Créatif (H/F)](https://www.linkedin.com/jobs/view/4463522529) | Renault Group | Guyancourt, Île-de-France, France | 2026-12-10 | 2026-12-22 | Linkedin |
+| ★★★ | [3D Modeler](https://www.linkedin.com/jobs/view/4505253241) | Plyform Studio | Wiesbaden, Hesse, Germany | 2026-12-25 | 2026-12-25 | Linkedin |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-82cb4977) | create the next "Dota", "PUBG", and "Clash of Clans" | Remote (remoto) | 2026-12-16 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-6a761e03) | Small Game Dev Studio | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-1dd0a317) | Kids Game Studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
