@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-26 · 104 ofertas de los últimos 21 días.
+Actualizado: 2026-12-27 · 102 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -18,7 +18,6 @@ Actualizado: 2026-12-26 · 104 ofertas de los últimos 21 días.
 | ★★★★★ | [Junior 3D Artist](https://gamejobs.work/jobs/junior-3d-artist-213d24c4) | Vertigo (en tu lista) | Istanbul, İstanbul, Turkey | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Generalist Environment Artist](https://gamejobs.work/jobs/generalist-environment-artist-4bd16f58) | Wolcen Studio - |  | 2026-12-08 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [3D Environment Artist](https://www.artstation.com/jobs/23Kl) | Playdead | Copenhagen, Capital Region, Denmark | 2026-12-07 | 2026-12-19 | ArtStation |
-| ★★★★ | [Unreal Engine - Environment Artist (m/w/d)](https://www.adzuna.de/land/ad/5991458142?se=0EJdr4zx8RGd66TepZIIPg&utm_medium=api&utm_source=40fef500&v=B7EEA709FDD1D8A81062553B945CA6EB17E4C985) | Maschinen- und Anlagenbau Karriere | Deutschland | 2026-12-05 | 2026-12-06 | Adzuna |
 | ★★★★ | [3D POS Designer / Grafik 3D POS](https://www.linkedin.com/jobs/view/4497410335) | UNIQUE JOB Sp. z o.o. | Warsaw, Mazowieckie, Poland | 2026-12-08 | 2026-12-08 | Linkedin |
 | ★★★★ | [Generalist Environment Artist](https://www.linkedin.com/jobs/view/4496848125) | Jobgether | Spain | 2026-12-08 | 2026-12-08 | Linkedin |
 | ★★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist) (F/H/NB)](https://www.linkedin.com/jobs/view/4497979885) | QUANTIC DREAM | Paris, Île-de-France, France | 2026-12-09 | 2026-12-09 | Linkedin |
@@ -30,7 +29,6 @@ Actualizado: 2026-12-26 · 104 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist - Vehicles Team](https://inibuilds.bamboohr.com/careers/28) | iniBuilds (en tu lista) |  | ? | 2026-12-15 | Web de iniBuilds |
 | ★★★★ | [Level Artist / Artysta Lokacji](https://apply.workable.com/j/B307AB5B86) | Sperasoft (en tu lista) | Warsaw, Poland (remoto) | 2026-12-17 | 2026-12-17 | Web de Sperasoft |
 | ★★★★ | [Intern Artist 3D Environment Art (m/f/d)](https://www.linkedin.com/jobs/view/4499845746) | Envision Entertainment GmbH | Ingelheim am Rhein, Rhineland-Palatinate, Germany | 2026-12-08 | 2026-12-19 | Linkedin |
-| ★★★★ | [STAGE - Graphiste 3D - Modélisation 3D de terrain à grande échelle - F / H](https://www.linkedin.com/jobs/view/4482740432) | Thales | Élancourt, Île-de-France, France | 2026-12-05 | 2026-12-19 | Linkedin |
 | ★★★★ | [3D Environment Artist Internship](https://www.dutchgamesindustry.nl/job/special-character-internship-3d-enviorment-art-february-2027) | Special Character | Utrecht | ? | 2026-12-19 | Dutch Games Industry |
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-4be0f072) | Milan Based Studio | Milan, Lombardy, Italy, Remote (remoto) | 2026-12-17 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [3D Artist, 2D Concept Artist & Animators Wanted](https://gamejobs.work/jobs/3d-artist-2d-concept-artist-animators-wanted-49d5321a) | Building an open-world action MMOARPG | Remote (remoto) | 2026-12-17 | 2026-12-19 | Game Artist Jobs |
@@ -45,7 +43,7 @@ Actualizado: 2026-12-26 · 104 ofertas de los últimos 21 días.
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-743c3d82) | A Melbourne-based independent game studio. | Remote (remoto) | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★★ | [realistic 3d environment middle](https://room8studio.com/talent/realistic-3d-environment-middle/) | Room 8 Romania | Romania | ? | 2026-12-21 | RGDA (Rumanía) |
 | ★★★★ | [Junior 3D Artist — Games](https://www.linkedin.com/jobs/view/4505178648) | Dark Cloud Games | Lisbon Metropolitan Area | 2026-12-22 | 2026-12-24 | Linkedin |
-| ★★★ | [3D Artist](https://www.adzuna.it/details/5991373868?utm_medium=api&utm_source=40fef500) | Solarparking Srl | Cadorago, Provincia di Como | 2026-12-05 | 2026-12-06 | Adzuna |
+| ★★★★ | [Game Artist - Fully Remote / Up to $140/hr](https://www.linkedin.com/jobs/view/4506383111) | Mercor | Germany (remoto) | 2026-12-26 | 2026-12-27 | Linkedin |
 | ★★★ | [3D Artist (m/w/d)](https://de.indeed.com/viewjob?jk=2ada45c7c9157ed8) | MAGNOLIA HOME | Bremen, HB, Germany | 2026-12-07 | 2026-12-08 | Indeed |
 | ★★★ | [3D Generalist](https://www.linkedin.com/jobs/view/4496889861) | APG Event Productions | Athens Metropolitan Area (remoto) | 2026-12-09 | 2026-12-09 | Linkedin |
 | ★★★ | [Remote Game Environment Artist – Dark Fantasy Worlds](https://www.adzuna.es/details/5995893923?utm_medium=api&utm_source=40fef500) | Side | España | 2026-12-09 | 2026-12-09 | Adzuna |
