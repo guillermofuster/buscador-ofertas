@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-27 · 102 ofertas de los últimos 21 días.
+Actualizado: 2026-12-28 · 104 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -100,6 +100,8 @@ Actualizado: 2026-12-27 · 102 ofertas de los últimos 21 días.
 | ★★★ | [Modeleur 3D](https://www.linkedin.com/jobs/view/4497216540) | Astrola studio | Nantes, Pays de la Loire, France | 2026-12-21 | 2026-12-22 | Linkedin |
 | ★★★ | [CS27 - Modeleur Numérique Créatif (H/F)](https://www.linkedin.com/jobs/view/4463522529) | Renault Group | Guyancourt, Île-de-France, France | 2026-12-10 | 2026-12-22 | Linkedin |
 | ★★★ | [3D Modeler](https://www.linkedin.com/jobs/view/4505253241) | Plyform Studio | Wiesbaden, Hesse, Germany | 2026-12-25 | 2026-12-25 | Linkedin |
+| ★★★ | [Renderista / Artista 3D](https://www.linkedin.com/jobs/view/4505021392) | LÁZARO ROSA-VIOLÁN STUDIO | Barcelona, Catalonia, Spain | 2026-12-28 | 2026-12-28 | Linkedin |
+| ★★★ | [3D Artist Intern — Snowman](https://www.notodoanimacion.es/ofertas-de-empleo/3d-artist-intern-snowman/) |  |  | 2026-12-27 | 2026-12-28 | notodoanimacion |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-82cb4977) | create the next "Dota", "PUBG", and "Clash of Clans" | Remote (remoto) | 2026-12-16 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-6a761e03) | Small Game Dev Studio | Remote (remoto) | 2026-12-15 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-1dd0a317) | Kids Game Studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
