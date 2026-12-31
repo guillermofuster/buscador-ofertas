@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-30 · 95 ofertas de los últimos 21 días.
+Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -15,8 +15,6 @@ Actualizado: 2026-12-30 · 95 ofertas de los últimos 21 días.
 | ★★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-403fdc87) | VR Production Department | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-2027-summer-internship-f847ffa6) | 2027 Summer Internship - AAA University Internship Program | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Junior 3D Artist](https://gamejobs.work/jobs/junior-3d-artist-213d24c4) | Vertigo (en tu lista) | Istanbul, İstanbul, Turkey | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
-| ★★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist) (F/H/NB)](https://www.linkedin.com/jobs/view/4497979885) | QUANTIC DREAM | Paris, Île-de-France, France | 2026-12-09 | 2026-12-09 | Linkedin |
-| ★★★★ | [Junior 3D Artist](https://www.adzuna.it/details/5996290320?utm_medium=api&utm_source=40fef500) | ZURU Tech | Modena, Provincia di Modena | 2026-12-09 | 2026-12-09 | Adzuna |
 | ★★★★ | [Freelance 3D Artist - Blender](https://www.adzuna.nl/details/5998203252?utm_medium=api&utm_source=40fef500) | Random Studio | Oud Zuid, Amsterdam | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★★ | [3D Generalist Amsterdam](https://www.adzuna.nl/details/5997486956?utm_medium=api&utm_source=40fef500) | Wenneker Group | Nederland | 2026-12-10 | 2026-12-10 | Adzuna |
 | ★★★★ | [3D Environment Artist](https://gamejobs.co/3D-Environment-Artist-at-Streamline-Games-9421) | Streamline Games |  | ? | 2026-12-12 | GameJobs.co |
@@ -39,12 +37,9 @@ Actualizado: 2026-12-30 · 95 ofertas de los últimos 21 días.
 | ★★★★ | [Junior 3D Artist — Games](https://www.linkedin.com/jobs/view/4505178648) | Dark Cloud Games | Lisbon Metropolitan Area | 2026-12-22 | 2026-12-24 | Linkedin |
 | ★★★★ | [Game Artist - Fully Remote / Up to $140/hr](https://www.linkedin.com/jobs/view/4506383111) | Mercor | Germany (remoto) | 2026-12-26 | 2026-12-27 | Linkedin |
 | ★★★★ | [3D Unity Environment Artist (Technical)](https://www.workwithindies.com/careers/friday-sundae-3d-unity-environment-artist-technical) | Friday Sundae | GMT ± 2 hours | 2026-12-29 | 2026-12-30 | Work With Indies |
-| ★★★ | [3D Generalist](https://www.linkedin.com/jobs/view/4496889861) | APG Event Productions | Athens Metropolitan Area (remoto) | 2026-12-09 | 2026-12-09 | Linkedin |
-| ★★★ | [Remote Game Environment Artist – Dark Fantasy Worlds](https://www.adzuna.es/details/5995893923?utm_medium=api&utm_source=40fef500) | Side | España | 2026-12-09 | 2026-12-09 | Adzuna |
-| ★★★ | [Motion Designer / 3D Artist (m/w/d)](https://www.adzuna.de/details/5995993304?utm_medium=api&utm_source=40fef500) | Light Art Studios GmbH | Hamburg-Altstadt, Hamburg | 2026-12-09 | 2026-12-09 | Adzuna |
-| ★★★ | [3D Artist](https://www.adzuna.it/details/5996295340?utm_medium=api&utm_source=40fef500) | MG Servizi di Ingegneria Srl | Roma, Provincia di Roma | 2026-12-09 | 2026-12-09 | Adzuna |
-| ★★★ | [Artiste 3D – Modélisation organique (Organic 3D Artist ) (F/H/NB)](https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream) | Quantic Dream | Paris, France | 2026-12-09 | 2026-12-09 | GameJobs.co |
-| ★★★ | [Motion Designer / 3D Artist](https://dk.indeed.com/viewjob?jk=73888d88154de796) | WPP Production | København, D84, Denmark | 2026-12-09 | 2026-12-10 | Indeed |
+| ★★★★ | [3D Environment Artist Intern](https://www.linkedin.com/jobs/view/4505750350) | Gameloft Barcelona | Barcelona, Catalonia, Spain | 2026-12-31 | 2026-12-31 | Linkedin |
+| ★★★★ | [3D Artist, Simulation](https://www.notodoanimacion.es/ofertas-de-empleo/3d-artist-simulation/) |  |  | 2026-12-31 | 2026-12-31 | notodoanimacion |
+| ★★★★ | [3D Environment Artist Intern](https://gameloft.teamtailor.com/jobs/8957601-3d-environment-artist-intern) | Gameloft (Europa) (en tu lista) | Barcelona, Spain (remoto) | 2026-12-31 | 2026-12-31 | Web de Gameloft (Europa) |
 | ★★★ | [(Artista 3D) num Estúdio de Jogos Indie](https://pt.indeed.com/viewjob?jk=7db8a7ff7200c5ac) | Confecciones Jaf S L | Guimarães, P03, Portugal (remoto) | 2026-12-11 | 2026-12-11 | Indeed |
 | ★★★ | [3D Game Artist - Freelance](https://gamejobs.co/3D-Game-Artist-Freelance-at-New-Moon-Production) | New Moon Production | Remote (remoto) | 2026-12-11 | 2026-12-11 | GameJobs.co |
 | ★★★ | [Vmt 3D Artist](https://www.adzuna.it/details/6001490092?utm_medium=api&utm_source=40fef500) | TXT e-solutions SPA | Cologno Monzese, Provincia di Milano | 2026-12-12 | 2026-12-12 | Adzuna |
