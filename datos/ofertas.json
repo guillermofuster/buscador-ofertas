@@ -3954,5 +3954,22 @@
   "encaje": 4,
   "encontrada": "2026-12-31",
   "anios": null
+ },
+ "ff809d7fc5699650f6e7": {
+  "empresa": "iNFORMERS AG",
+  "puesto": "3D Environment/Props Artist",
+  "url": "https://www.skillshot.pl/jobs/40219-3d-environment-props-artist-at-informers-ag",
+  "fuente": "Skillshot",
+  "pais": "Poland",
+  "ubicacion": "Polonia",
+  "remoto": true,
+  "publicada": "2026-12-31",
+  "descripcion": "Jesteśmy małym niezależnym studiem. Wierzymy, że pasja i zaangażowanie współpracowników są podstawą sukcesu firmy. Dlatego też budujemy przyjazne i kreatywne środowisko pracy, sprzyjające wspólnym wysiłkom na rzecz osiągnięcia sukcesu. Tworzymy projekty, które niosą ze sobą przesłanie, które przyniesie trwałą wartość społeczności graczy. Jednocześnie nieustannie poszukujemy rozwiązań, które pozwolą nam wprowadzać innowacje w tworzeniu gier. Trzon naszego zespołu stanowią utalentowani i doświadczeni twórcy gier, często nagradzani za swoje osiągnięcia. Do jeszcze oficjalnie niezapowiedzianego projektu gry komputerowej na PC (symulatora), poszukujemy doświadczonego/wykwalifikowanego projektanta/ki środowiska i/lub propsów 3D. O projekcie: Projekt jest na zaawansowanym etapie pod względem implementacji rozgrywki i obecnie wkracza w fazę dopracowywania warstwy wizualnej. Klimat gry utrzymany w stylizowanej, toonowej estetyce, inspirowanej animacjami studia Pixar. Twoje zadanie: opracowanie modularnych zestawów otoczenia: np. wnętrza, budynki, ulice, teren, z elementami pasującymi do wspólnej siatki (grid) :: wykonanie propsów: np. meble, szyldy, od drobnego wyposażenia po obiekty wyróżniające lokację (hero props) :: tworzenie roślinności i elementów naturalnych: drzewa, krzewy, trawa, skały :: współtworzenie standardów produkcji: skali, wymiarów modułów, pivotów, nazewnictwa, texel density oraz budżetów polygonów i tekstur :: realizacja pełnego procesu: blockout, modelowanie, UV, baking (gdy potrzebny), tekstury i LOD-y :: przygotowanie wariantów obiektów (kolor, zużycie, wyposażenie) z użyciem trim sheetów, atlasów, tekstur kafelkowych i masek :: dopasowanie propsów do postaci: właściwa skala, punkty chwytu i interakcji, podział na ruchome części (np. drzwi, szuflady) :: wdrożenie assetów w Unity: import, materiały w [URP / HDRP], collidery, LOD Group i uporządkowane prefaby :: składanie i dekorowanie scen w Unity (set dressing) na podstawie konceptów i blockoutów poziomów :: współpraca z Art Directorem, level designerem, 3D Character Artist, programistą i w zależności wprowadzanie poprawek na podstawie uzyskanej informacji zwrotnej :: Wymagania względem kandydatów: min. 3 lata doświadczenia w tworzeniu otoczenia lub propsów 3D do gier albo portfolio na równorzędnym poziomie :: praktyczne doświadczenie w tworzeniu modularnych zestawów otoczenia, udokumentowane w portfolio (warunek konieczny) :: praktyczne doświadczenie w pracy z Unity (warunek konieczny): samodzielny import i konfiguracja assetów, praca na prefabach, budowanie scen :: portfolio ze stylizowanymi pracami, w tym co najmniej jedną kompletną sceną w silniku :: bardzo dobre wyczucie stylizacji: czytelne kształty, świadome upraszczanie, spójny poziom detalu :: dobre wyczucie skali, proporcji, kompozycji i koloru :: biegłość w Blenderze, Maya lub 3ds Max :: bardzo dobra znajomość Substance 3D Painter lub podobnego programu :: umiejętność tworzenia i stosowania trim sheetów, atlasów i tekstur kafelkowych :: znajomość optymalizacji scen w Unity: liczba polygonów i materiałów, draw calls, batching, GPU instancing, LOD-y, occlusion culling :: umiejętność pracy na podstawie konceptów, moodboardów i referencji :: samodzielność, terminowość i dobra komunikacja :: Mile widziane: udział w co najmniej jednej wydanej grze, najlepiej stworzonej w Unity :: znajomość Blendera, ZBrusha lub innego narzędzia do rzeźbienia :: znajomość Substance 3D Designer :: umiejętność oświetlania scen w Unity: światło wypiekane i dynamiczne, Light Probes, post-processing :: tworzenie shaderów w Shader Graph (np. woda, wiatr w roślinności, mieszanie materiałów, vertex painting) :: doświadczenie z narzędziami Terrain i ProBuilder :: proste animacje obiektów (np. drzwi, mechanizmy) lub podstawy VFX :: doświadczenie z narzędziami proceduralnymi (Geometry Nodes, Houdini) :: W ramach współpracy oferujemy: rozliczenie w ramach UoD lub B2B :: stawka za realizację projektu UI do uzgodnienia :: możliwość pracy z",
+  "salario": null,
+  "en_lista": false,
+  "id": "ff809d7fc5699650f6e7",
+  "encaje": 5,
+  "encontrada": "2027-01-01",
+  "anios": 3
  }
 }

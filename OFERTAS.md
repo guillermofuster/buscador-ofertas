@@ -1,6 +1,6 @@
 # Ofertas vigentes
 
-Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
+Actualizado: 2027-01-01 · 84 ofertas de los últimos 21 días.
 
 | Encaje | Puesto | Empresa | Lugar | Publicada | Encontrada | Fuente |
 |---|---|---|---|---|---|---|
@@ -15,8 +15,7 @@ Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 | ★★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-403fdc87) | VR Production Department | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-2027-summer-internship-f847ffa6) | 2027 Summer Internship - AAA University Internship Program | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★★ | [Junior 3D Artist](https://gamejobs.work/jobs/junior-3d-artist-213d24c4) | Vertigo (en tu lista) | Istanbul, İstanbul, Turkey | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
-| ★★★★ | [Freelance 3D Artist - Blender](https://www.adzuna.nl/details/5998203252?utm_medium=api&utm_source=40fef500) | Random Studio | Oud Zuid, Amsterdam | 2026-12-10 | 2026-12-10 | Adzuna |
-| ★★★★ | [3D Generalist Amsterdam](https://www.adzuna.nl/details/5997486956?utm_medium=api&utm_source=40fef500) | Wenneker Group | Nederland | 2026-12-10 | 2026-12-10 | Adzuna |
+| ★★★★★ | [3D Environment/Props Artist](https://www.skillshot.pl/jobs/40219-3d-environment-props-artist-at-informers-ag) | iNFORMERS AG | Polonia (remoto) | 2026-12-31 | 2027-01-01 | Skillshot |
 | ★★★★ | [3D Environment Artist](https://gamejobs.co/3D-Environment-Artist-at-Streamline-Games-9421) | Streamline Games |  | ? | 2026-12-12 | GameJobs.co |
 | ★★★★ | [3D Generalist — Full CGI Pipeline (C4D/Redshift/AE) / Flexible Schedule](https://www.adzuna.nl/land/ad/6001798075?se=fFJ52j338RGSCe0hnxOY1A&utm_medium=api&utm_source=40fef500&v=67E395705176382291AB872EAF0D7873CEA55954) | Wenneker Group | Nederland | 2026-12-13 | 2026-12-13 | Adzuna |
 | ★★★★ | [3D Artist - Vehicles Team](https://inibuilds.bamboohr.com/careers/28) | iniBuilds (en tu lista) |  | ? | 2026-12-15 | Web de iniBuilds |
@@ -29,7 +28,6 @@ Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 | ★★★★ | [Illustration Art Intern](https://gamejobs.work/jobs/illustration-art-intern-7b73bfba) | AAA Internship | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Environment Artist](https://gamejobs.work/jobs/environment-artist-9be43be3) | Bristol-based independent studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★★★ | [Generalist Environment Artist](https://wolcenstudio.bamboohr.com/careers/73) | Wolcen Studio East | Remote - Europe (remoto) | ? | 2026-12-19 | RGDA (Rumanía) |
-| ★★★★ | [3D Artist (weapon skins)](https://www.linkedin.com/jobs/view/4500860577) | CrossTalent | Cyprus (remoto) | 2026-12-10 | 2026-12-20 | Linkedin |
 | ★★★★ | [Undergraduate 3D Artist](https://gamejobs.work/jobs/undergraduate-3d-artist-0bc95016) | Purdue University - |  | 2026-12-19 | 2026-12-20 | Game Artist Jobs |
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-virtual-reality-4a9509d0) | Virtual Reality | - Keyport, WA, US | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-743c3d82) | A Melbourne-based independent game studio. | Remote (remoto) | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
@@ -53,11 +51,9 @@ Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 | ★★★ | [3D Game Artist - Freelance](https://www.linkedin.com/jobs/view/4500721105) | Game Companies | Hamburg, Hamburg, Germany | 2026-12-11 | 2026-12-16 | Linkedin |
 | ★★★ | [3D Art Generalist - Brookhaven](https://gamejobs.co/3D-Art-Generalist-Brookhaven-at-Voldex-5616) | Voldex | Remote (remoto) | 2026-12-16 | 2026-12-16 | GameJobs.co |
 | ★★★ | [3D Artist](https://himalayas.app/companies/neogroup-eu/jobs/3d-artist-9312063508?utm_source=api) | NEO GROUP | Belarus (remoto) | 2026-12-15 | 2026-12-16 | Himalayas |
-| ★★★ | [3D Artist / AI Game Artist / Visual Designer (Kyiv, Office/Hybrid)](https://ingamejob.com/en/job/junior-mobile-game-designer) | Megavast Ltd | Kyiv | 2026-12-10 | 2026-12-16 | InGameJob |
 | ★★★ | [Game Artist Internship](https://www.linkedin.com/jobs/view/4499406325) | Ovinn | France | 2026-12-18 | 2026-12-18 | Linkedin |
 | ★★★ | [Level Artist](https://ingamejob.com/en/job/level-artist-33) | Next Genium | Remote (remoto) | 2026-12-18 | 2026-12-18 | InGameJob |
 | ★★★ | [BIM Modeleur H/F](https://www.linkedin.com/jobs/view/4499728103) | Vulcain Engineering Group | Lyon, Auvergne-Rhône-Alpes, France | 2026-12-17 | 2026-12-19 | Linkedin |
-| ★★★ | [Modeleur prototypiste](https://www.linkedin.com/jobs/view/4500677386) | ARRK LCO | Alby-sur-Chéran, Auvergne-Rhône-Alpes, France | 2026-12-10 | 2026-12-19 | Linkedin |
 | ★★★ | [Modeleur BIM H/F](https://www.linkedin.com/jobs/view/4485806481) | Extia Ingénierie | Île-de-France, France | 2026-12-15 | 2026-12-19 | Linkedin |
 | ★★★ | [BIM Modeleur - Phasage 4D F/H](https://www.linkedin.com/jobs/view/4501931991) | B-Hive Engineering | St.-Denis, Île-de-France, France | 2026-12-14 | 2026-12-19 | Linkedin |
 | ★★★ | [BIM Modeleur Revit (H/F)](https://www.linkedin.com/jobs/view/4411744916) | NEO2 | Saint-Nazaire, Occitanie, France | 2026-12-13 | 2026-12-19 | Linkedin |
@@ -84,7 +80,6 @@ Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 | ★★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-749f5149) | Stretched Studio - Montpellier - France, Montpellier | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★ | [3D Artist H/F/NB](https://gamejobs.work/jobs/3d-artist-h-f-nb-87f95f60) | Ludogram - Lille - France, Lille | France | 2026-12-21 | 2026-12-21 | Game Artist Jobs |
 | ★★★ | [Modeleur 3D](https://www.linkedin.com/jobs/view/4497216540) | Astrola studio | Nantes, Pays de la Loire, France | 2026-12-21 | 2026-12-22 | Linkedin |
-| ★★★ | [CS27 - Modeleur Numérique Créatif (H/F)](https://www.linkedin.com/jobs/view/4463522529) | Renault Group | Guyancourt, Île-de-France, France | 2026-12-10 | 2026-12-22 | Linkedin |
 | ★★★ | [3D Modeler](https://www.linkedin.com/jobs/view/4505253241) | Plyform Studio | Wiesbaden, Hesse, Germany | 2026-12-25 | 2026-12-25 | Linkedin |
 | ★★★ | [Renderista / Artista 3D](https://www.linkedin.com/jobs/view/4505021392) | LÁZARO ROSA-VIOLÁN STUDIO | Barcelona, Catalonia, Spain | 2026-12-28 | 2026-12-28 | Linkedin |
 | ★★★ | [3D Artist Intern — Snowman](https://www.notodoanimacion.es/ofertas-de-empleo/3d-artist-intern-snowman/) |  |  | 2026-12-27 | 2026-12-28 | notodoanimacion |
@@ -93,4 +88,3 @@ Actualizado: 2026-12-31 · 90 ofertas de los últimos 21 días.
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-1dd0a317) | Kids Game Studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Artist](https://gamejobs.work/jobs/3d-artist-0a84b99f) | Leading Mobile Gaming Studio | Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
 | ★★ | [3D Generalist](https://gamejobs.work/jobs/3d-generalist-8464d2d6) | Recruitment Agency | Germany, Remote (remoto) | 2026-12-11 | 2026-12-19 | Game Artist Jobs |
-| ★★ | [3D Generalist](https://gamejobs.work/jobs/3d-generalist-49e8c501) | 8Bit | Remote (remoto) | 2026-12-10 | 2026-12-19 | Game Artist Jobs |
